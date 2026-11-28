@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-11-28T08:00:14Z",
+  "generatedAt": "2026-11-28T20:17:03Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-en-exam-papers-circulate-on-whatsapp-despite-tighter-security-at-morocco-s-teacher-recruitment-test",
+      "title": "Exam papers circulate on WhatsApp despite tighter security at Morocco's teacher recruitment tests",
+      "link": "https://en.hespress.com/150114-exam-papers-circulate-on-whatsapp-despite-tighter-security-at-moroccos-teacher-recruitment-tests.html",
+      "description": "Photographs of examination papers circulated on WhatsApp and Telegram groups on Saturday as candidates attempted to obtain outside assistance during Morocco’s teacher recruitment tests, despite new anti-cheating measures introduced by the Education Ministry. According to digital posts and photographs reviewed by Hespress, some candidates began sharing examination questions as early as 9 a.m., using private […] The post Exam papers circulate on WhatsApp despite tighter security at Morocco's teach",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-11-28T17:37:12Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-confiance-dans-les-institutions-la-s-curit-et-la-justice-arrivent-en-t-te",
+      "title": "Confiance dans les institutions : la sécurité et la justice arrivent en tête",
+      "link": "https://fr.hespress.com/498274-confiance-dans-les-institutions-la-securite-et-la-justice-arrivent-en-tete.html",
+      "description": "Les institutions souveraines bénéficient d’une confiance élevée chez les citoyens marocains, avec en tête les services de sécurité qui enregistrent les niveaux de confiance les plus élevés avec 91 % pour les Forces armées royales (FAR) et la Direction générale de la sûreté nationale (DGSN), selon une étude. Une récente étude de l’institut de recherche […] The post Confiance dans les institutions : la sécurité et la justice arrivent en tête appeared first on Hespress Français - Actualités du Maro",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-11-28T16:50:33Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-71862711-26-vuln-rabilit-critique-affectant-realvnc",
       "title": "71862711/26 - Vulnérabilité critique affectant RealVNC",
