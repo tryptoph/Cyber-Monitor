@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-11-28T20:17:03Z",
+  "generatedAt": "2026-11-29T07:39:55Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -14,6 +14,58 @@
   ],
   "items": [
     {
+      "id": "hespress-fr-de-marrakech-la-nasa-le-parcours-remarquable-de-noura-ed-dahmany",
+      "title": "De Marrakech à la NASA : le parcours remarquable de Noura Ed-Dahmany",
+      "link": "https://fr.hespress.com/498433-de-marrakech-a-la-nasa-le-parcours-remarquable-de-noura-ed-dahmany.html",
+      "description": "La jeune scientifique marocaine Noura Ed-Dahmany, originaire de Marrakech, a fait l’objet d’un portrait élogieux publié par l’agence spatiale américaine (NASA). Chercheuse assistante au prestigieux Goddard Space Flight Center, elle met la science spatiale et la modélisation climatique au service de la sécurité alimentaire et de la gestion de l’eau au Maroc. C’est une nouvelle […] The post De Marrakech à la NASA : le parcours remarquable de Noura Ed-Dahmany appeared first on Hespress Français - A",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-11-29T00:10:31Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-handicap-outre-le-certificat-m-dical-une-enqu-te-sociale-pour-attribuer-la-carte",
+      "title": "Handicap : outre le certificat médical, une enquête sociale pour attribuer la carte",
+      "link": "https://fr.hespress.com/498310-handicap-outre-le-certificat-medical-une-enquete-sociale-pour-attribuer-la-carte.html",
+      "description": "L’attribution de la carte du handicap devrait prochainement obéir à des critères plus larges que la seule reconnaissance médicale. Le ministère chargé de l’Inclusion sociale entend instaurer un dispositif combinant diagnostic médical et enquête sociale afin de mieux identifier les bénéficiaires des aides et des prestations publiques. Présentée vendredi par Rachid Hamouni devant la Chambre […] The post Handicap : outre le certificat médical, une enquête sociale pour attribuer la carte appeared fi",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-11-28T22:15:49Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-morocco-s-army-and-police-earn-91-public-trust-as-hospitals-lag-behind-study-finds",
+      "title": "Morocco's army and police earn 91% public trust as hospitals lag behind, study finds",
+      "link": "https://en.hespress.com/150122-moroccos-army-and-police-earn-91-public-trust-as-hospitals-lag-behind-study-finds.html",
+      "description": "Morocco’s armed forces and national police command the highest levels of public trust among the country’s institutions, at 91% each, while public hospitals rank considerably lower at 53%, according to a study by the Moroccan Institute for Policy Analysis (MIPA). The findings reveal a substantial divide between confidence in security institutions and public services, particularly […] The post Morocco's army and police earn 91% public trust as hospitals lag behind, study finds appeared first on HE",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-11-28T21:02:36Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-moroccan-teacher-suspended-after-classroom-taco-video-raises-concerns-over-school-advertising",
+      "title": "Moroccan teacher suspended after classroom taco video raises concerns over school advertising",
+      "link": "https://en.hespress.com/150119-moroccan-teacher-suspended-after-classroom-taco-video-raises-concerns-over-school-advertising.html",
+      "description": "Morocco’s Education Ministry has suspended a primary school teacher in Nouaceur province after she posted a video showing herself eating tacos at school, citing alleged breaches of professional conduct and concerns over pupils’ privacy. The provincial education directorate said Saturday that an investigation committee visited the school on Friday, questioned the teacher and confirmed that […] The post Moroccan teacher suspended after classroom taco video raises concerns over school advertising a",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-11-28T20:21:26Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
       "id": "hespress-en-exam-papers-circulate-on-whatsapp-despite-tighter-security-at-morocco-s-teacher-recruitment-test",
       "title": "Exam papers circulate on WhatsApp despite tighter security at Morocco's teacher recruitment tests",
       "link": "https://en.hespress.com/150114-exam-papers-circulate-on-whatsapp-despite-tighter-security-at-moroccos-teacher-recruitment-tests.html",
@@ -22,19 +74,6 @@
       "sourceKey": "hespress-en",
       "category": "morocco",
       "published": "2026-11-28T17:37:12Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-confiance-dans-les-institutions-la-s-curit-et-la-justice-arrivent-en-t-te",
-      "title": "Confiance dans les institutions : la sécurité et la justice arrivent en tête",
-      "link": "https://fr.hespress.com/498274-confiance-dans-les-institutions-la-securite-et-la-justice-arrivent-en-tete.html",
-      "description": "Les institutions souveraines bénéficient d’une confiance élevée chez les citoyens marocains, avec en tête les services de sécurité qui enregistrent les niveaux de confiance les plus élevés avec 91 % pour les Forces armées royales (FAR) et la Direction générale de la sûreté nationale (DGSN), selon une étude. Une récente étude de l’institut de recherche […] The post Confiance dans les institutions : la sécurité et la justice arrivent en tête appeared first on Hespress Français - Actualités du Maro",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-11-28T16:50:33Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
