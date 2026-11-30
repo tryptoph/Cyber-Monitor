@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-11-29T20:40:22Z",
+  "generatedAt": "2026-11-30T08:38:44Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,19 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-le-brouillage-des-signaux-gps-et-radio-une-menace-croissante-sur-les-civils",
+      "title": "Le brouillage des signaux GPS et radio, une menace croissante sur les civils",
+      "link": "https://fr.hespress.com/498402-le-brouillage-des-signaux-gps-et-radio-une-menace-croissante-sur-les-civils.html",
+      "description": "Des convois humanitaires opérant en zone de crise aux avions de ligne et navires marchands, la sécurité des déplacements et des communications repose aujourd’hui sur l’intégrité du spectre électromagnétique. Devenu un terrain d’affrontement majeur des conflits modernes, cet espace invisible est de plus en plus saturé par des opérations de brouillage et de falsification de […] The post Le brouillage des signaux GPS et radio, une menace croissante sur les civils appeared first on Hespress Français",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-11-30T02:54:18Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-71862711-26-vuln-rabilit-critique-affectant-realvnc",
       "title": "71862711/26 - Vulnérabilité critique affectant RealVNC",
@@ -206,19 +219,6 @@
       "published": "2026-11-26T21:41:35Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-s-curit-des-barrages-un-nouveau-cadre-r-glementaire-pour-renforcer-le-contr-le",
-      "title": "Sécurité des barrages : Un nouveau cadre réglementaire pour renforcer le contrôle",
-      "link": "https://www.lavieeco.com/au-royaume/securite-des-barrages-un-nouveau-cadre-reglementaire-pour-renforcer-le-controle/",
-      "description": "Le gouvernement renforce le dispositif de surveillance et de sécurité des barrages à travers l’adoption d’un projet de décret fixant les critères de classification des ouvrages, la fréquence des contrôles techniques et les modalités d’évaluation des risques. L’article Sécurité des barrages : Un nouveau cadre réglementaire pour renforcer le contrôle est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-11-26T18:10:50Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
