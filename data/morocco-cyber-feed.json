@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-04T20:58:25Z",
+  "generatedAt": "2026-12-05T08:00:04Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -144,19 +144,6 @@
       "type": "news"
     },
     {
-      "id": "hespress-fr-l-ia-dans-l-enseignement-du-fran-ais-menace-ou-opportunit-pour-l-cole-marocaine",
-      "title": "L’IA dans l’enseignement du français: menace ou opportunité pour l’école marocaine?",
-      "link": "https://fr.hespress.com/499184-lia-dans-lenseignement-du-francais-menace-ou-opportunite-pour-lecole-marocaine.html",
-      "description": "Il y a quelque chose d’étrangement révélateur dans la fascination que suscite aujourd’hui l’intelligence artificielle. À entendre certains discours, elle annoncerait une ère nouvelle où les difficultés s’effaceraient enfin devant la puissance de la technologie; à écouter d’autres voix, elle constituerait déjà une menace pour l’intelligence humaine, une sorte de rival silencieux dont il conviendrait […] The post L’IA dans l’enseignement du français: menace ou opportunité pour l’école marocaine? a",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-04T20:49:10Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
       "id": "hespress-en-iss-report-details-how-minurso-withdrawal-could-fuel-tensions-in-the-sahara",
       "title": "ISS report details how MINURSO withdrawal could fuel tensions in the Sahara",
       "link": "https://en.hespress.com/150517-iss-report-details-how-minurso-withdrawal-could-fuel-tensions-in-the-sahara.html",
@@ -165,19 +152,6 @@
       "sourceKey": "hespress-en",
       "category": "morocco",
       "published": "2026-12-04T20:00:01Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-imp-ts-retraites-aides-sociales-les-changements-attendus-au-1er-janvier-2027",
-      "title": "Impôts, retraites, aides sociales : les changements attendus au 1er janvier 2027",
-      "link": "https://fr.hespress.com/499174-impots-retraites-aides-sociales-les-changements-attendus-au-1er-janvier-2027.html",
-      "description": "La réforme de l’impôt sur le revenu, la revalorisation des pensions de retraite et des allocations sociales, mais aussi la hausse de certains droits de douane figurent parmi les principales dispositions du projet de loi de finances 2027. Adopté jeudi 3 décembre à la majorité par la Chambre des conseillers, le texte prévoit plusieurs mesures […] The post Impôts, retraites, aides sociales : les changements attendus au 1er janvier 2027 appeared first on Hespress Français - Actualités du Maroc .",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-04T19:30:30Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
