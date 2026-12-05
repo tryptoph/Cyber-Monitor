@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-05T08:00:04Z",
+  "generatedAt": "2026-12-05T20:40:21Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "dgssi-72290512-26-vuln-rabilit-s-critiques-identifi-es-affectant-ping-identity",
+      "title": "72290512/26 - Vulnérabilités critiques identifiées affectant Ping Identity",
+      "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-identifiees-affectant-ping-identity",
+      "description": "Official DGSSI / maCERT security bulletin.",
+      "source": "DGSSI / maCERT",
+      "sourceKey": "dgssi",
+      "category": "official",
+      "published": "2026-12-05T20:40:21Z",
+      "countryCode": "MA",
+      "official": true,
+      "type": "news"
+    },
+    {
+      "id": "lavieeco-une-centaine-de-diplomates-en-visite-l-h-pital-universitaire-international-mohammed-vi-de-rabat",
+      "title": "Une centaine de diplomates en visite à l’Hôpital Universitaire International Mohammed VI de Rabat",
+      "link": "https://www.lavieeco.com/influences/une-centaine-de-diplomates-en-visite-a-lhopital-universitaire-international-mohammed-vi-de-rabat/",
+      "description": "Inauguré il y a un peu plus d'un an par le Souverain, l'hôpital réunit plus de trente spécialités médicales et chirurgicales, précise la même source, ajoutant que \"certaines de ses technologies sont des premières en Afrique\" et que des prises en charge qui imposaient parfois un départ à l'étranger se font désormais à Rabat. L’article Une centaine de diplomates en visite à l’Hôpital Universitaire International Mohammed VI de Rabat est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-05T09:50:34Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-72280412-26-vuln-rabilit-s-critiques-activement-exploit-es-affectant-mitel-micollab-et",
       "title": "72280412/26 - Vulnérabilités critiques activement exploitées affectant Mitel MiCollab et…",
@@ -144,19 +170,6 @@
       "type": "news"
     },
     {
-      "id": "hespress-en-iss-report-details-how-minurso-withdrawal-could-fuel-tensions-in-the-sahara",
-      "title": "ISS report details how MINURSO withdrawal could fuel tensions in the Sahara",
-      "link": "https://en.hespress.com/150517-iss-report-details-how-minurso-withdrawal-could-fuel-tensions-in-the-sahara.html",
-      "description": "The withdrawal of the United Nations Mission for the Referendum in the Sahara (MINURSO) could intensify hostilities between Morocco and the Polisario Front and heighten regional tensions, the Institute for Security Studies (ISS), a pan-African nonprofit think tank, has warned. In a report titled “Without UN Observers, Western Sahara Risks Military Escalation,” senior researcher Hassane […] The post ISS report details how MINURSO withdrawal could fuel tensions in the Sahara appeared first on HESP",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-04T20:00:01Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
       "id": "dgssi-72180312-26-vuln-rabilit-affectant-des-produits-atlassian",
       "title": "72180312/26 - Vulnérabilité affectant des produits Atlassian",
       "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-des-produits-atlassian",
@@ -243,19 +256,6 @@
       "sourceKey": "dgssi",
       "category": "official",
       "published": "2026-12-04T08:01:36Z",
-      "countryCode": "MA",
-      "official": true,
-      "type": "news"
-    },
-    {
-      "id": "dgssi-72100212-26-vuln-rabilit-critique-affectant-django",
-      "title": "72100212/26 - Vulnérabilité critique affectant Django",
-      "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-django-0",
-      "description": "Official DGSSI / maCERT security bulletin.",
-      "source": "DGSSI / maCERT",
-      "sourceKey": "dgssi",
-      "category": "official",
-      "published": "2026-12-03T07:44:56Z",
       "countryCode": "MA",
       "official": true,
       "type": "news"
