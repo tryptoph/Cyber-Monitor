@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-05T20:40:21Z",
+  "generatedAt": "2026-12-07T08:30:51Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "lavieeco-conf-rence-de-l-onu-sur-l-eau-fatima-ezzahra-el-mansouri-repr-sente-le-roi-abou-dhabi",
+      "title": "Conférence de l’ONU sur l’eau : Fatima Ezzahra El Mansouri représente le Roi à Abou Dhabi",
+      "link": "https://www.lavieeco.com/pouvoirs/conference-de-lonu-sur-leau-fatima-ezzahra-el-mansouri-represente-le-roi-a-abou-dhabi/",
+      "description": "La Cheffe du gouvernement est arrivée dimanche à Abou Dhabi pour prendre part à la Conférence des Nations Unies sur l’eau, prévue du 8 au 10 décembre. L’événement vise à accélérer la concrétisation des engagements internationaux en matière de sécurité hydrique. L’article Conférence de l’ONU sur l’eau : Fatima Ezzahra El Mansouri représente le Roi à Abou Dhabi est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-07T08:18:26Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-ar-item",
+      "title": "إيرادات قياسية لصناعة السلاح العالمية",
+      "link": "https://www.hespress.com/%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9-%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-1851835.html",
+      "description": "بلغت إيرادات أكبر 100 شركة مصنعة للأسلحة في العالم 766 مليار دولار خلال عام 2025، مسجلة رقما قياسيا جديدا، بفعل تصاعد النزاعات الدولية وارتفاع الإنفاق العسكري، خاصة في أوروبا، وفق تقرير لمعهد ستوكهولم الدولي لأبحاث السلام “سيبري” صدر اليوم الاثنين. وأوضح التقرير أن إيرادات 85 شركة من أصل 100 ارتفعت مقارنة بالعام السابق، فيما استحوذت […] The post إيرادات قياسية لصناعة السلاح العالمية appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-07T08:11:52Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-72290512-26-vuln-rabilit-s-critiques-identifi-es-affectant-ping-identity",
       "title": "72290512/26 - Vulnérabilités critiques identifiées affectant Ping Identity",
