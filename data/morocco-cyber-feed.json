@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-11T15:20:55Z",
+  "generatedAt": "2026-12-12T09:44:08Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -113,19 +113,6 @@
       "sourceKey": "lavieeco",
       "category": "morocco",
       "published": "2026-12-11T14:07:57Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-en-prince-harry-meghan-markle-and-openai-ceo-sam-altman-among-millions-affected-by-passport-data-ex",
-      "title": "Prince Harry, Meghan Markle and OpenAI CEO Sam Altman among millions affected by passport data exposure",
-      "link": "https://en.hespress.com/150979-prince-harry-meghan-markle-and-openai-ceo-sam-altman-among-millions-affected-by-passport-data-exposure.html",
-      "description": "Britain launched an investigation Friday after vulnerabilities in the immigration systems of six countries exposed passport and visa records belonging to millions of travelers, including Prince Harry, Meghan Markle and OpenAI CEO Sam Altman. Cybersecurity researcher Eaton Zveare uncovered the security flaws in Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka, presenting his findings Thursday […] The post Prince Harry, Meghan Markle and OpenAI CEO Sam Altman among millions affected by passpor",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-11T13:34:56Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
@@ -271,19 +258,6 @@
       "published": "2026-12-10T23:01:56Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-s-curit-routi-re-la-narsa-int-gre-les-comit-s-et-en-assure-le-secr-tariat",
-      "title": "Sécurité routière : La NARSA intègre les comités et en assure le secrétariat",
-      "link": "https://www.lavieeco.com/au-royaume/securite-routiere-la-narsa-integre-les-comites-et-en-assure-le-secretariat/",
-      "description": "Adopté jeudi en Conseil de gouvernement, le projet de décret N°2.26.414 modifie celui de 2006 et réorganise la cadence des réunions ainsi que les délais d'évaluation. L’article Sécurité routière : La NARSA intègre les comités et en assure le secrétariat est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-12-10T16:22:57Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
