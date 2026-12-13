@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-12T09:44:08Z",
+  "generatedAt": "2026-12-13T04:38:23Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-ar-item",
+      "title": "الزابيري يواصل هز الشباك في \"الليغا\"",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d9%87%d8%b2-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d9%83-%d9%81%d9%8a-%d8%a7%d9%84%d9%84%d9%8a%d8%ba%d8%a7-1854820.html",
+      "description": "يواصل المهاجم المغربي ياسر الزابيري تأكيد قيمته الهجومية في تجربته الاحترافية بإسبانيا، بعدما أضاف هدفاً جديداً إلى رصيده التهديفي، خلال مواجهة فريقه راسينغ سانتاندير أمام ريال بيتيس التي انتهت بالتعادل 1-1 مساء السبت، لحساب الجولة السادسة عشرة من الدوري الإسباني. وترك الدولي المغربي بصمته في المباراة، بعدما ترجم مجهودات زملائه إلى هدف مميز في الدقيقة […] The post الزابيري يواصل هز الشباك في \"الليغا\" appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-12T23:08:08Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-hammouchi-honors-top-students-police-officers-and-retirees-at-annual-excellence-ceremony",
+      "title": "Hammouchi honors top students, police officers and retirees at annual excellence ceremony",
+      "link": "https://en.hespress.com/151072-hammouchi-honors-top-students-police-officers-and-retirees-at-annual-excellence-ceremony.html",
+      "description": "Morocco’s Director General of National Security and Territorial Surveillance, Abdellatif Hammouchi, presided over the annual excellence ceremony organized by the Mohammed VI Foundation for Social Works for National Security Employees in Rabat on Saturday, December 12. Held at the main conference hall of the new headquarters of the General Directorate of National Security (DGSN), the […] The post Hammouchi honors top students, police officers and retirees at annual excellence ceremony appeared fi",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-12T21:32:47Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-72691112-26-vuln-rabilit-s-dans-des-extensions-joomla",
       "title": "72691112/26 - Vulnérabilités dans des extensions Joomla",
