@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-15T14:06:47Z",
+  "generatedAt": "2026-12-16T08:41:19Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,19 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "lavieeco-abdellatif-jouahri-le-ciblage-d-inflation-report-janvier-2028",
+      "title": "Abdellatif Jouahri : Le ciblage d’inflation reporté à janvier 2028",
+      "link": "https://www.lavieeco.com/argent/abdellatif-jouahri-le-ciblage-dinflation-reporte-a-janvier-2028/",
+      "description": "Initialement prévu pour 2027, le passage au ciblage de l’inflation devrait finalement intervenir en 2028. Le manque de préparation des TPE et PME et les incertitudes entourant la conjoncture internationale plaident pour une approche prudente, malgré un dispositif techniquement prêt. L’article Abdellatif Jouahri : Le ciblage d’inflation reporté à janvier 2028 est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-15T19:10:39Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-72781412-26-vuln-rabilit-s-dans-microsoft-defender",
       "title": "72781412/26 - Vulnérabilités dans Microsoft Defender",
