@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-16T21:12:41Z",
+  "generatedAt": "2026-12-17T06:04:45Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,58 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-ar-2027",
+      "title": "تراجع الإنتاج وضعف الطلب .. أسواق النفط تواجه معادلة صعبة في 2027",
+      "link": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%88%d8%b6%d8%b9%d9%81-%d8%a7%d9%84%d8%b7%d9%84%d8%a8-%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%81%d8%b7-1856470.html",
+      "description": "حذرت الوكالة الدولية للطاقة من استمرار المخاطر التي تهدد تعافي الإمدادات النفطية العالمية، في ظل تصاعد الهجمات على ناقلات النفط والمنشآت الطاقية في الشرق الأوسط وروسيا، بالتزامن مع تراجع الاستهلاك في عدد من الاقتصادات الكبرى، ما يضع الأسواق أمام معادلة معقدة تتمثل في احتمال تسجيل فائض في الإنتاج خلال سنة 2027، رغم استمرار الاضطرابات التي […] The post تراجع الإنتاج وضعف الطلب .. أسواق النفط تواجه معادلة صعبة في 2027 appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-17T02:00:44Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-stabilit-financi-re-jouahri-appelle-mieux-anticiper-les-risques-et-renforcer-la-coop-ration",
+      "title": "Stabilité financière : Jouahri appelle à mieux anticiper les risques et à renforcer la coopération",
+      "link": "https://fr.hespress.com/500733-stabilite-financiere-jouahri-appelle-a-mieux-anticiper-les-risques-et-a-renforcer-la-cooperation.html",
+      "description": "Face à la multiplication des risques géopolitiques, climatiques, technologiques et cybernétiques, la stabilité financière ne peut plus être appréhendée à travers la seule solidité des établissements bancaires. Elle suppose une lecture plus large des interdépendances entre les institutions, les marchés et les infrastructures financières, ainsi qu’une capacité accrue à anticiper les chocs et à y […] The post Stabilité financière : Jouahri appelle à mieux anticiper les risques et à renforcer la coo",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-17T00:20:45Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-morocco-s-central-bank-puts-business-readiness-at-the-heart-of-dirham-reform",
+      "title": "Morocco’s central bank puts business readiness at the heart of dirham reform",
+      "link": "https://en.hespress.com/151306-moroccos-central-bank-puts-business-readiness-at-the-heart-of-dirham-reform.html",
+      "description": "Morocco’s central bank has postponed its transition to inflation targeting until January 2028, opting to retain the current exchange rate framework amid global economic uncertainty and the formation of a new government following the 2026 elections. Bank Al-Maghrib Governor Abdellatif Jouahri said Tuesday that technical preparations for the reform, including a white paper, had been […] The post Morocco’s central bank puts business readiness at the heart of dirham reform appeared first on HESPRESS",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-16T22:48:07Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-mondial-2030-le-maroc-met-trois-stades-suppl-mentaires-dans-la-balance-l-espagne-confront-e-aux-",
+      "title": "Mondial 2030 : le Maroc met trois stades supplémentaires dans la balance, l’Espagne confrontée aux incertitudes",
+      "link": "https://fr.hespress.com/500727-mondial-2030-le-maroc-met-trois-stades-supplementaires-dans-la-balance-lespagne-confrontee-aux-incertitudes.html",
+      "description": "Le Maroc ne compte pas nécessairement s’en tenir aux six stades inscrits dans le dossier de candidature du Mondial 2030. Alors que la FIFA affine ses choix concernant les enceintes qui accueilleront la compétition, le Royaume a proposé trois infrastructures supplémentaires, dont il se dit prêt à doubler la capacité. Une disponibilité qui contraste avec […] The post Mondial 2030 : le Maroc met trois stades supplémentaires dans la balance, l’Espagne confrontée aux incertitudes appeared first on He",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-16T22:33:30Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-72901612-26-vuln-rabilit-s-dans-les-produits-d-link",
       "title": "72901612/26 - Vulnérabilités dans les produits D-Link",
