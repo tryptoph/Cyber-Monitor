@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-18T12:58:39Z",
+  "generatedAt": "2026-12-18T22:08:29Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,45 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-narsa-adoption-d-une-nouvelle-proc-dure-d-immatriculation-et-de-transfert-de-propri-t-des-cyclom",
+      "title": "NARSA: Adoption d'une nouvelle procédure d'immatriculation et de transfert de propriété des cyclomoteurs à compter du 1er janvier 2027",
+      "link": "https://fr.hespress.com/501026-narsa-adoption-dune-nouvelle-procedure-dimmatriculation-et-de-transfert-de-propriete-des-cyclomoteurs-a-compter-du-1er-janvier-2027.html",
+      "description": "L’Agence nationale de la sécurité routière (NARSA) a annoncé l’adoption, à compter du 1er janvier 2027, d’une nouvelle procédure d’immatriculation et de transfert de propriété des cyclomoteurs. Cette nouvelle procédure repose sur le remplacement du titre de propriété par un certificat d’immatriculation (carte grise) et le transfert de la gestion de ces opérations aux agences […] The post NARSA: Adoption d'une nouvelle procédure d'immatriculation et de transfert de propriété des cyclomoteurs à co",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-18T20:49:13Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-algeria-s-road-project-to-mauritania-faces-uncertainty-after-missed-completion-deadline",
+      "title": "Algeria’s road project to Mauritania faces uncertainty after missed completion deadline",
+      "link": "https://en.hespress.com/151408-algerias-road-project-to-mauritania-faces-uncertainty-after-missed-completion-deadline.html",
+      "description": "Reports that Algeria may have suspended construction of the 840-kilometer road linking Tindouf to Mauritania’s Zouérat have raised questions about the future of a major bilateral infrastructure project that has already missed its July 2026 completion deadline. Algerian opposition figure Said Bensdira claimed that companies working on the project had received instructions to halt construction […] The post Algeria’s road project to Mauritania faces uncertainty after missed completion deadline appe",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-18T16:06:04Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "lavieeco-alerte-m-t-o-chutes-de-neige-et-fortes-rafales-de-vent",
+      "title": "Alerte météo: Chutes de neige et fortes rafales de vent",
+      "link": "https://www.lavieeco.com/influences/climat/alerte-meteo-chutes-de-neige-et-fortes-rafales-de-vent/",
+      "description": "La Direction générale de la météorologie annonce des chutes de neige et des rafales de vent, dimanche, dans certaines provinces du Royaume. Niveau d'alerte orange. L’article Alerte météo: Chutes de neige et fortes rafales de vent est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-18T13:21:52Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73131812-26-vuln-rabilit-s-dans-les-produits-ibm",
       "title": "73131812/26 - Vulnérabilités dans les produits IBM",
@@ -139,19 +178,6 @@
       "sourceKey": "aujourdhui",
       "category": "morocco",
       "published": "2026-12-18T11:04:16Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-renseignement-et-antiterrorisme-le-maroc-au-centre-de-l-architecture-s-curitaire-espagnole",
-      "title": "Renseignement et antiterrorisme : le Maroc au centre de l’architecture sécuritaire espagnole",
-      "link": "https://fr.hespress.com/500878-renseignement-et-antiterrorisme-le-maroc-au-centre-de-larchitecture-securitaire-espagnole.html",
-      "description": "Le Maroc est désigné, aux côtés de la France et des États-Unis, comme un partenaire stratégique de l’Espagne en matière de sécurité, selon un rapport qui affirme que « coopérer avec le Maroc, dans un cadre fondé sur la réciprocité et assorti de garanties, c’est défendre les intérêts et la sécurité des Espagnols ». Dans […] The post Renseignement et antiterrorisme : le Maroc au centre de l’architecture sécuritaire espagnole appeared first on Hespress Français - Actualités du Maroc .",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-18T09:45:57Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
@@ -349,32 +375,6 @@
       "published": "2026-12-17T13:24:28Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-alerte-m-t-o-pluies-fortes-et-chutes-de-neige-dans-certaines-provinces",
-      "title": "Alerte météo : Pluies fortes et chutes de neige dans certaines provinces",
-      "link": "https://www.lavieeco.com/au-royaume/alerte-meteo-pluies-fortes-et-chutes-de-neige-dans-certaines-provinces/",
-      "description": "Des pluies ou averses localement fortes et des chutes de neige au delà de 2.000 mètres sont attendues, jeudi et vendredi, dans certaines provinces du Royaume. L’article Alerte météo : Pluies fortes et chutes de neige dans certaines provinces est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-12-17T12:39:43Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-info-en-images-souss-massa-la-recherche-scientifique-au-service-de-la-s-curit-hydrique",
-      "title": "Info en images. Souss-Massa : La recherche scientifique au service de la sécurité hydrique",
-      "link": "https://www.lavieeco.com/videos/info-en-images-souss-massa-la-recherche-scientifique-au-service-de-la-securite-hydrique/",
-      "description": "Une quarantaine d’experts internationaux sont réunis au Complexe horticole d’Agadir, du 14 au 16 décembre. L’enjeu est d’apporter des réponses concrètes aux défis de l’eau, notamment dans les territoires à forte vocation agricole. L’article Info en images. Souss-Massa : La recherche scientifique au service de la sécurité hydrique est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-12-17T11:27:49Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
