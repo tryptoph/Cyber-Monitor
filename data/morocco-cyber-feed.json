@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-18T22:08:29Z",
+  "generatedAt": "2026-12-19T05:25:28Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -14,6 +14,32 @@
   ],
   "items": [
     {
+      "id": "hespress-ar-203",
+      "title": "المغرب يسجل ارتفاعا بنسبة 203 بالمائة في عمليات التزييف العميق",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b3%d8%ac%d9%84-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9%d8%a7-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-203-%d8%a8%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d8%a9-%d9%81%d9%8a-1857991.html",
+      "description": "كشفت النسخة السادسة من تقرير “الاحتيال في الهوية 2026-2027″، الصادر عن شركة “Sumsub” المتخصصة في منع الاحتيال الإلكتروني والأمن السيبراني، عن ارتفاع عمليات التزييف العميق في المغرب بنسبة وصلت إلى 203 في المائة، مقابل تراجع معدل الاحتيال بنسبة 67 في المائة، مشيرا في الوقت ذاته إلى ارتفاع عمليات التزييف العميق بنسبة 1205 في المائة في […] The post المغرب يسجل ارتفاعا بنسبة 203 بالمائة في عمليات التزييف العميق appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-19T05:00:49Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-mondial-2030-lekjaa-appelle-au-respect-des-droits-des-travailleurs-sur-les-chantiers-au-maroc",
+      "title": "Mondial 2030 : Lekjaa appelle au respect des droits des travailleurs sur les chantiers au Maroc",
+      "link": "https://fr.hespress.com/501030-mondial-2030-lekjaa-appelle-au-respect-des-droits-des-travailleurs-sur-les-chantiers-au-maroc.html",
+      "description": "Fouzi Lekjaa, ministre de l’Économie et des Finances et de l’Efficacité publique, a affirmé que le caractère exceptionnel des projets liés à la Coupe du monde, ou l’urgence de certains d’entre eux, ne saurait justifier des manquements aux droits des travailleurs et des salariés. Intervenant vendredi à Rabat, à l’occasion de la célébration du centenaire […] The post Mondial 2030 : Lekjaa appelle au respect des droits des travailleurs sur les chantiers au Maroc appeared first on Hespress Français ",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-19T00:03:18Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
       "id": "hespress-fr-narsa-adoption-d-une-nouvelle-proc-dure-d-immatriculation-et-de-transfert-de-propri-t-des-cyclom",
       "title": "NARSA: Adoption d'une nouvelle procédure d'immatriculation et de transfert de propriété des cyclomoteurs à compter du 1er janvier 2027",
       "link": "https://fr.hespress.com/501026-narsa-adoption-dune-nouvelle-procedure-dimmatriculation-et-de-transfert-de-propriete-des-cyclomoteurs-a-compter-du-1er-janvier-2027.html",
@@ -22,19 +48,6 @@
       "sourceKey": "hespress-fr",
       "category": "morocco",
       "published": "2026-12-18T20:49:13Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-en-algeria-s-road-project-to-mauritania-faces-uncertainty-after-missed-completion-deadline",
-      "title": "Algeria’s road project to Mauritania faces uncertainty after missed completion deadline",
-      "link": "https://en.hespress.com/151408-algerias-road-project-to-mauritania-faces-uncertainty-after-missed-completion-deadline.html",
-      "description": "Reports that Algeria may have suspended construction of the 840-kilometer road linking Tindouf to Mauritania’s Zouérat have raised questions about the future of a major bilateral infrastructure project that has already missed its July 2026 completion deadline. Algerian opposition figure Said Bensdira claimed that companies working on the project had received instructions to halt construction […] The post Algeria’s road project to Mauritania faces uncertainty after missed completion deadline appe",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-18T16:06:04Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
