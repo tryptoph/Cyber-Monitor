@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-19T12:28:23Z",
+  "generatedAt": "2026-12-19T21:28:11Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,58 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-en-minurso-to-end-use-of-helicopter-that-connected-un-posts-east-and-west-of-sahara-berm",
+      "title": "MINURSO to end use of helicopter that connected UN posts east and west of Sahara berm",
+      "link": "https://en.hespress.com/151481-minurso-to-end-use-of-helicopter-that-connected-un-posts-east-and-west-of-sahara-berm.html",
+      "description": "The United Nations mission in the Sahara (MINURSO) plans to discontinue the use of a helicopter that transported military and civilian personnel between observation posts on either side of the security berm by the end of December, an informed source told Hespress. Operated by a Ukrainian crew, the helicopter allowed UN personnel to travel between […] The post MINURSO to end use of helicopter that connected UN posts east and west of Sahara berm appeared first on HESPRESS English - Morocco News .",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-19T21:21:00Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "lavieeco-dgsn-294-policiers-et-retrait-s-d-cor-s-de-wissams-royaux",
+      "title": "DGSN : 294 policiers et retraités décorés de Wissams Royaux",
+      "link": "https://www.lavieeco.com/au-royaume/dgsn-294-policiers-et-retraites-decores-de-wissams-royaux/",
+      "description": "Abdellatif Hammouchi a présidé, samedi à Rabat, la cérémonie de remise de ces Hautes Distinctions Royales, décernées en reconnaissance des services rendus à la patrie et à la sécurité des citoyens. L’article DGSN : 294 policiers et retraités décorés de Wissams Royaux est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-19T18:43:34Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-ar-item",
+      "title": "اتحاد طنجة يهزم تواركة بهدف نظيف",
+      "link": "https://www.hespress.com/%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d9%8a%d9%87%d8%b2%d9%85-%d8%aa%d9%88%d8%a7%d8%b1%d9%83%d8%a9-%d8%a8%d9%87%d8%af%d9%81-%d9%86%d8%b8%d9%8a%d9%81-1858532.html",
+      "description": "ارتقى اتحاد طنجة إلى المركز الثالث في سبورة ترتيب البطولة الوطنية الاحترافية لكرة القدم، عقب فوزه على الاتحاد الرياضي التوركي بهدف دون رد، في المباراة التي جمعتهما، اليوم السبت، على أرضية الملعب الكبير لمدينة طنجة، لحساب الجولة الـ11. وانتهى الشوط الأول بالتعادل السلبي، رغم المحاولات الهجومية التي أتيحت للفريقين، قبل أن يرتفع إيقاع المباراة خلال […] The post اتحاد طنجة يهزم تواركة بهدف نظيف appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-19T18:12:20Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "lavieeco-professeurs-assistants-des-preuves-refaites-apr-s-enqu-te",
+      "title": "Professeurs assistants : des épreuves refaites après enquête",
+      "link": "https://www.lavieeco.com/au-royaume/professeurs-assistants-des-epreuves-refaites-apres-enquete/",
+      "description": "À la suite de réclamations sur certains résultats, le ministère de l'Éducation nationale a ordonné des investigations, dont les conclusions ont conduit à la réorganisation du concours dans cinq spécialités. L’article Professeurs assistants : des épreuves refaites après enquête est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-19T15:36:34Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73211812-26-vuln-rabilit-critique-activement-exploit-e-affectant-onlyoffice-workspace",
       "title": "73211812/26 - Vulnérabilité critique activement exploitée affectant ONLYOFFICE Workspace",
@@ -115,32 +167,6 @@
       "published": "2026-12-19T12:28:23Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-14",
-      "title": "ولاة وعمال يشددون مراقبة ميزانيات 14 جماعة قبل إقفال السنة المالية",
-      "link": "https://www.hespress.com/%d9%88%d9%84%d8%a7%d8%a9-%d9%88%d8%b9%d9%85%d8%a7%d9%84-%d9%8a%d8%b4%d8%af%d8%af%d9%88%d9%86-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d9%85%d9%8a%d8%b2%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-14-%d8%ac%d9%85%d8%a7-1857963.html",
-      "description": "أصدرت المصالح المركزية بوزارة الداخلية توجيهات جديدة إلى ولاة الجهات وعمال العمالات والأقاليم، بدءا بجهتي الدار البيضاء-سطات والرباط-سلا-القنيطرة، من أجل حث رؤساء الجماعات الواقعة ضمن نفوذهم الترابي على التقيد الصارم بضوابط تصفية النفقات والإشهاد بإنجاز الخدمات (Certification du service fait)، قبيل إقفال السنة المالية الجارية، على خلفية اختلالات مرتبطة بتسارع وتيرة استهلاك الاعتمادات المالية المفتوحة […] The post ولاة وعمال يشددون مراقبة ميزانيات 14 جماعة قبل إقفال السنة المالية appeared first o",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-19T11:30:06Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-en-deepfake-fraud-surges-203-in-morocco-despite-sharp-decline-in-overall-identity-fraud",
-      "title": "Deepfake fraud surges 203% in Morocco despite sharp decline in overall identity fraud",
-      "link": "https://en.hespress.com/151442-deepfake-fraud-surges-203-in-morocco-despite-sharp-decline-in-overall-identity-fraud.html",
-      "description": "Deepfake fraud in Morocco surged 203% in 2026 even as the country’s overall identity fraud rate fell by 67%, according to the sixth edition of the Identity Fraud Report 2026–2027 published by cybersecurity and identity verification company Sumsub. The increase was considerably higher in neighboring Algeria, where detected deepfake cases rose by 1,205%. Drawing on […] The post Deepfake fraud surges 203% in Morocco despite sharp decline in overall identity fraud appeared first on HESPRESS English ",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-19T10:01:55Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
@@ -336,32 +362,6 @@
       "published": "2026-12-17T22:14:02Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-tva-le-gouvernement-adopte-un-d-cret-pour-appliquer-les-mesures-fiscales-du-plf-2027",
-      "title": "TVA : Le gouvernement adopte un décret pour appliquer les mesures fiscales du PLF 2027",
-      "link": "https://www.lavieeco.com/au-royaume/tva-le-gouvernement-adopte-un-decret-pour-appliquer-les-mesures-fiscales-du-plf-2027/",
-      "description": "Le texte encadre notamment les exonérations accordées au Fonds d’héritage lié au Mondial 2030 et prévoit un taux réduit de 10% pour certains équipements de pêche maritime. L’article TVA : Le gouvernement adopte un décret pour appliquer les mesures fiscales du PLF 2027 est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-12-17T19:31:54Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-notariat-le-gouvernement-approuve-une-r-forme-pour-moderniser-et-largir-les-missions-de-la-profe",
-      "title": "Notariat : Le gouvernement approuve une réforme pour moderniser et élargir les missions de la profession",
-      "link": "https://www.lavieeco.com/affaires/secteurs/notariat-le-gouvernement-approuve-une-reforme-pour-moderniser-et-elargir-les-missions-de-la-profession/",
-      "description": "Renforcement des conditions d’accès, digitalisation de l’activité, élargissement des attributions et amélioration de la gouvernance professionnelle figurent parmi les principaux axes de cette réforme, qui vise à consolider la sécurité juridique des transactions. L’article Notariat : Le gouvernement approuve une réforme pour moderniser et élargir les missions de la profession est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-12-17T18:50:37Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
