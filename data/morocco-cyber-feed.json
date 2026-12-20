@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-20T05:15:56Z",
+  "generatedAt": "2026-12-20T12:34:59Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-ar-2017",
+      "title": "الأردن ينفذ أكبر عملية إعدام منذ 2017",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%8a%d9%86%d9%81%d8%b0-%d8%a3%d9%83%d8%a8%d8%b1-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d8%a5%d8%b9%d8%af%d8%a7%d9%85-%d9%85%d9%86%d8%b0-2017-1858770.html",
+      "description": "نفذت السلطات الأردنية، فجر اليوم الأحد، أحكام الإعدام شنقا بحق تسعة مدانين بارتكاب جرائم إرهابية، بينهم مدانون بتنفيذ الهجوم على كنيسة بمحافظة الكرك وقتل عناصر أمنية، في أكبر عملية إعدام تشهدها المملكة الأردنية منذ سنة 2017. وأعلن محمد المومني، وزير الاتصال الحكومي الناطق الرسمي باسم الحكومة الأردنية، في بيان، تنفيذ أحكام الإعدام داخل مركز إصلاح […] The post الأردن ينفذ أكبر عملية إعدام منذ 2017 appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-20T11:45:42Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-spanish-study-identifies-morocco-as-key-partner-in-western-mediterranean-security",
+      "title": "Spanish study identifies Morocco as key partner in western mediterranean security",
+      "link": "https://en.hespress.com/151488-spanish-study-identifies-morocco-as-key-partner-in-western-mediterranean-security.html",
+      "description": "A new strategic study by Spain’s Instituto Coordenadas de Gobernanza y Economía Aplicada has identified Morocco, France and the United States as key partners in strengthening Spain’s security architecture in the western Mediterranean, arguing that closer intelligence cooperation is essential to counter cross-border threats, particularly jihadist activity originating in the Sahel. Titled “Security Architecture in […] The post Spanish study identifies Morocco as key partner in western mediterranea",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-20T11:00:08Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "hespress-en-minurso-to-end-use-of-helicopter-that-connected-un-posts-east-and-west-of-sahara-berm",
       "title": "MINURSO to end use of helicopter that connected UN posts east and west of Sahara berm",
