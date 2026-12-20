@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-19T21:28:11Z",
+  "generatedAt": "2026-12-20T05:15:56Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -35,19 +35,6 @@
       "sourceKey": "lavieeco",
       "category": "morocco",
       "published": "2026-12-19T18:43:34Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "اتحاد طنجة يهزم تواركة بهدف نظيف",
-      "link": "https://www.hespress.com/%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d9%8a%d9%87%d8%b2%d9%85-%d8%aa%d9%88%d8%a7%d8%b1%d9%83%d8%a9-%d8%a8%d9%87%d8%af%d9%81-%d9%86%d8%b8%d9%8a%d9%81-1858532.html",
-      "description": "ارتقى اتحاد طنجة إلى المركز الثالث في سبورة ترتيب البطولة الوطنية الاحترافية لكرة القدم، عقب فوزه على الاتحاد الرياضي التوركي بهدف دون رد، في المباراة التي جمعتهما، اليوم السبت، على أرضية الملعب الكبير لمدينة طنجة، لحساب الجولة الـ11. وانتهى الشوط الأول بالتعادل السلبي، رغم المحاولات الهجومية التي أتيحت للفريقين، قبل أن يرتفع إيقاع المباراة خلال […] The post اتحاد طنجة يهزم تواركة بهدف نظيف appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-19T18:12:20Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
