@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-20T21:45:05Z",
+  "generatedAt": "2026-12-21T05:52:29Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -14,14 +14,27 @@
   ],
   "items": [
     {
-      "id": "hespress-fr-ciblage-de-l-inflation-le-grand-virage-de-bam-attendra-2028",
-      "title": "Ciblage de l'inflation : le grand virage de BAM attendra 2028",
-      "link": "https://fr.hespress.com/500679-ciblage-de-linflation-le-grand-virage-de-bam-attendra-2028.html",
-      "description": "Dossier technique finalisé, Livre blanc prêt : Bank Al-Maghrib a pourtant décidé de différer d’un an son passage au ciblage de l’inflation, désormais attendu en janvier 2028. Elle veut y associer le nouvel Exécutif et mesurer les incertitudes mondiales avant de franchir le pas, et la deuxième étape de flexibilisation du régime de change viendra […] The post Ciblage de l'inflation : le grand virage de BAM attendra 2028 appeared first on Hespress Français - Actualités du Maroc .",
+      "id": "hespress-fr-tesla-pr-voit-l-expansion-de-son-usine-en-allemagne-pour-produire-des-robotaxis",
+      "title": "Tesla prévoit l'expansion de son usine en Allemagne pour produire des robotaxis",
+      "link": "https://fr.hespress.com/501271-tesla-prevoit-lexpansion-de-son-usine-en-allemagne-pour-produire-des-robotaxis.html",
+      "description": "Le directeur de l’Usine Tesla en Allemagne, André Thierig, a annoncé que ce site de production, situé près de Berlin, prévoit d’embaucher des milliers d’employés supplémentaires dans le cadre de son expansion pour inclure la production de taxis robots autonomes. « Je suis presque certain qu’il faudra recruter plusieurs milliers d’employés supplémentaires », dans l’usine de Grünheide, […] The post Tesla prévoit l'expansion de son usine en Allemagne pour produire des robotaxis appeared first on He",
       "source": "Hespress Français",
       "sourceKey": "hespress-fr",
       "category": "morocco",
-      "published": "2026-12-20T17:33:50Z",
+      "published": "2026-12-21T03:55:18Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-usa-vers-un-recours-accru-l-ia-dans-le-contr-le-du-trafic-a-rien",
+      "title": "USA : vers un recours accru à l’IA dans le contrôle du trafic aérien",
+      "link": "https://fr.hespress.com/501152-usa-vers-un-recours-accru-a-lia-dans-le-controle-du-trafic-aerien.html",
+      "description": "L’administration fédérale de l’aviation américaine (FAA) envisage de confier à l’intelligence artificielle certaines fonctions actuellement assurées par les contrôleurs aériens, notamment la gestion des appareils à haute altitude. Selon le New York Times, le directeur adjoint de la division du trafic aérien de la FAA, Chris Wilbanks, a indiqué lors d’une récente réunion que l’agence […] The post USA : vers un recours accru à l’IA dans le contrôle du trafic aérien appeared first on Hespress Franç",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-20T23:11:01Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
