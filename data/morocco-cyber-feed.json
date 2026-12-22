@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-22T14:18:39Z",
+  "generatedAt": "2026-12-22T23:16:30Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,71 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-cybers-curit-maroc-telecom-renforce-ses-ambitions-technologiques-avec-l-acquisition-de-dataprote",
+      "title": "Cybersécurité : Maroc Telecom renforce ses ambitions technologiques avec l'acquisition de Dataprotect",
+      "link": "https://fr.hespress.com/501552-cybersecurite-maroc-telecom-renforce-ses-ambitions-technologiques-avec-lacquisition-de-dataprotect.html",
+      "description": "Itissalat Al-Maghrib S.A. (Maroc Telecom) a signé un contrat avec le fondateur, PDG et actionnaire unique de Dataprotect, en vue d’acquérir 100% de la société. Maroc Telecom acquerra 75 % du capital social à la réalisation de l’opération et les 25 % restants au cours des cinq années qui suivront. Son fondateur et PDG continuera […] The post Cybersécurité : Maroc Telecom renforce ses ambitions technologiques avec l'acquisition de Dataprotect appeared first on Hespress Français - Actualités du Mar",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-22T21:20:35Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-morocco-s-dgsn-process-nearly-790-000-criminal-cases-in-2026-with-a-94-5-clearance-rate",
+      "title": "Morocco's DGSN process nearly 790,000 criminal cases in 2026 with a 94.5% clearance rate",
+      "link": "https://en.hespress.com/151632-moroccos-dgsn-process-nearly-790000-criminal-cases-in-2026-with-a-94-5-clearance-rate.html",
+      "description": "Morocco’s General Directorate of National Security (DGSN) processed 790,028 criminal cases in 2026, resolving 745,762 of them and recording a case-clearance rate of approximately 94.5%, according to figures released by the national police. Investigations and field operations conducted by police units led to the arrest and referral of 755,032 people to the competent public prosecutors’ […] The post Morocco's DGSN process nearly 790,000 criminal cases in 2026 with a 94.5% clearance rate appeared f",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-22T21:00:39Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "lavieeco-cybers-curit-maroc-telecom-en-passe-d-acqu-rir-dataprotect",
+      "title": "Cybersécurité : Maroc Telecom en passe d’acquérir Dataprotect",
+      "link": "https://www.lavieeco.com/affaires/cybersecurite-maroc-telecom-en-passe-dacquerir-dataprotect/",
+      "description": "Maroc Telecom accélère sa transformation vers un modèle de TechCo avec le projet d’acquisition de Dataprotect L’opérateur acquerra 75% du capital à la réalisation de l’opération, puis les 25% restants au cours des cinq années suivantes. L’article Cybersécurité : Maroc Telecom en passe d’acquérir Dataprotect est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-22T20:31:12Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "lavieeco-syst-me-financier-des-fondamentaux-solides-la-vigilance-reste-de-mise",
+      "title": "Système financier : Des fondamentaux solides…la vigilance reste de mise",
+      "link": "https://www.lavieeco.com/argent/systeme-financier-des-fondamentaux-solidesla-vigilance-reste-de-mise/",
+      "description": "Le système financier continue de démontrer sa capacité de résistance. Si les risques systémiques demeurent globalement modérés, les incertitudes internationales, le ralentissement économique attendu en 2027 et les évolutions des marchés financiers appellent à une vigilance soutenue. L’article Système financier : Des fondamentaux solides…la vigilance reste de mise est apparu en premier sur La Vie éco .",
+      "source": "La Vie Eco",
+      "sourceKey": "lavieeco",
+      "category": "morocco",
+      "published": "2026-12-22T19:55:51Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-apple-corrige-une-faille-critique-sur-iphone-potentiellement-exploit-e-dans-des-attaques-cibl-es",
+      "title": "Apple corrige une faille critique sur iPhone, potentiellement exploitée dans des attaques ciblées",
+      "link": "https://fr.hespress.com/501495-apple-corrige-une-faille-critique-sur-iphone-potentiellement-exploitee-dans-des-attaques-ciblees.html",
+      "description": "Apple a déployé plusieurs mises à jour de sécurité pour corriger une vulnérabilité zero-day sur iPhone, qui aurait été exploitée dans le cadre d’attaques sophistiquées visant des personnes ciblées. Le groupe technologique a également corrigé deux autres failles touchant notamment la navigation web et la sécurité des communications. Apple renforce la sécurité de ses appareils […] The post Apple corrige une faille critique sur iPhone, potentiellement exploitée dans des attaques ciblées appeared fi",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-22T18:16:07Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73362212-26-vuln-rabilit-s-dans-les-produits-trend-micro",
       "title": "73362212/26 - Vulnérabilités dans les produits Trend Micro",
@@ -128,58 +193,6 @@
       "published": "2026-12-22T14:18:37Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-fortes-rafales-de-vent-et-fortes-pluies-mardi-et-mercredi-dans-certaines-provinces",
-      "title": "Fortes rafales de vent et fortes pluies, mardi et mercredi, dans certaines provinces",
-      "link": "https://fr.hespress.com/501474-fortes-rafales-de-vent-et-fortes-pluies-mardi-et-mercredi-dans-certaines-provinces.html",
-      "description": "De fortes rafales de vent avec risque de chasse-poussières et de fortes pluies par endroits sont attendues, mardi et mercredi, dans certaines provinces du Royaume, indique la Direction générale de la météorologie (DGM). Ainsi, de fortes rafales de vent (75 à 90 km/h) avec risque de chasse-poussières sont prévues, du mardi à 13h00 au mercredi […] The post Fortes rafales de vent et fortes pluies, mardi et mercredi, dans certaines provinces appeared first on Hespress Français - Actualités du Maroc ",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-22T13:11:18Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-barrages-les-r-serves-d-eau-bondissent-de-94-1-en-un-an-malgr-des-disparit-s-r-gionales",
-      "title": "Barrages : les réserves d’eau bondissent de 94,1 % en un an, malgré des disparités régionales",
-      "link": "https://fr.hespress.com/501450-barrages-les-reserves-deau-bondissent-de-941-en-un-an-malgre-des-disparites-regionales.html",
-      "description": "Plusieurs barrages du royaume ont enregistré des hausses dans leurs réserves en eau ces derniers jours grâce aux pluies. Certains barrages ont enregistré des apports importants, comme Oued El Makhazine, Agdez et Ahmed El Hansali. Mais la situation n’est pas la même pour tous les barrages, car pour d’autres ont connu une baisse, notamment Al […] The post Barrages : les réserves d’eau bondissent de 94,1 % en un an, malgré des disparités régionales appeared first on Hespress Français - Actualités d",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-22T13:07:44Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-en-cyber-incidents-double-at-european-banks-what-happens-if-a-moroccan-bank-is-hit",
-      "title": "Cyber incidents double at European banks: What happens if a Moroccan bank is hit?",
-      "link": "https://en.hespress.com/151599-cyber-incidents-double-at-european-banks-what-happens-if-a-moroccan-bank-is-hit.html",
-      "description": "Cyber incidents reported by European banks doubled from 45 in 2025 to 90 in 2026, prompting a senior European Central Bank official to advise households to keep emergency cash reserves in anticipation of more frequent disruptions to banking services. Anneli Tuominen, a member of the ECB’s Supervisory Board, told German newspaper Handelsblatt on Monday that […] The post Cyber incidents double at European banks: What happens if a Moroccan bank is hit? appeared first on HESPRESS English - Morocco N",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-22T11:37:12Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-en-spain-visa-appointments-for-certain-students-open-at-5-p-m-today-in-rabat",
-      "title": "Spain visa appointments for certain students open at 5 p.m. today in Rabat",
-      "link": "https://en.hespress.com/151593-spain-visa-appointments-for-certain-students-open-at-5-p-m-today-in-rabat.html",
-      "description": "Applicants planning to pursue non-university studies in Spain can access a dedicated visa appointment window at 5 p.m. Tuesday through the BLS International website in Rabat. According to procedures published by Spain’s consulate in Rabat, the weekly appointment category is reserved for applicants pursuing language courses or vocational training who have not previously held a […] The post Spain visa appointments for certain students open at 5 p.m. today in Rabat appeared first on HESPRESS Englis",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-22T11:26:21Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
