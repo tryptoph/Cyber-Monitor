@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-22T23:16:30Z",
+  "generatedAt": "2026-12-23T06:13:07Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,19 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-italie-pr-s-de-385-000-marocains-recens-s-parmi-les-r-sidents-trangers",
+      "title": "Italie : près de 385.000 Marocains recensés parmi les résidents étrangers",
+      "link": "https://fr.hespress.com/501497-italie-pres-de-385-000-marocains-recenses-parmi-les-residents-etrangers.html",
+      "description": "Les Marocains constituent la troisième communauté étrangère la plus importante en Italie, avec environ 385.000 résidents, soit 8,1 % de l’ensemble de la population étrangère du pays. Selon les dernières données de l’Institut national italien de la sécurité sociale (INPS), ils arrivent derrière les Roumains et les Albanais. La communauté marocaine figure parmi les principales […] The post Italie : près de 385.000 Marocains recensés parmi les résidents étrangers appeared first on Hespress Français",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-23T04:11:31Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "hespress-fr-cybers-curit-maroc-telecom-renforce-ses-ambitions-technologiques-avec-l-acquisition-de-dataprote",
       "title": "Cybersécurité : Maroc Telecom renforce ses ambitions technologiques avec l'acquisition de Dataprotect",
@@ -61,19 +74,6 @@
       "sourceKey": "lavieeco",
       "category": "morocco",
       "published": "2026-12-22T19:55:51Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-apple-corrige-une-faille-critique-sur-iphone-potentiellement-exploit-e-dans-des-attaques-cibl-es",
-      "title": "Apple corrige une faille critique sur iPhone, potentiellement exploitée dans des attaques ciblées",
-      "link": "https://fr.hespress.com/501495-apple-corrige-une-faille-critique-sur-iphone-potentiellement-exploitee-dans-des-attaques-ciblees.html",
-      "description": "Apple a déployé plusieurs mises à jour de sécurité pour corriger une vulnérabilité zero-day sur iPhone, qui aurait été exploitée dans le cadre d’attaques sophistiquées visant des personnes ciblées. Le groupe technologique a également corrigé deux autres failles touchant notamment la navigation web et la sécurité des communications. Apple renforce la sécurité de ses appareils […] The post Apple corrige une faille critique sur iPhone, potentiellement exploitée dans des attaques ciblées appeared fi",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-22T18:16:07Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
