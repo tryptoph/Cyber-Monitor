@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-23T23:12:26Z",
+  "generatedAt": "2026-12-24T06:20:51Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-transformation-num-rique-le-gouvernement-d-voile-sa-strat-gie-pour-s-curiser-les-donn-es-des-mar",
+      "title": "Transformation numérique : Le gouvernement dévoile sa stratégie pour sécuriser les données des Marocains",
+      "link": "https://fr.hespress.com/501593-transformation-numerique-le-gouvernement-devoile-sa-strategie-pour-securiser-les-donnees-des-marocains.html",
+      "description": "À mesure que les administrations marocaines accélèrent leur transition numérique et que les usages de l’intelligence artificielle se généralisent, la protection des données personnelles s’impose comme un enjeu majeur pour les pouvoirs publics. Le gouvernement entend désormais renforcer les dispositifs de cybersécurité, développer des infrastructures technologiques nationales et mieux encadrer l’exploitation des données sensibles. Une […] The post Transformation numérique : Le gouvernement dévoil",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-24T00:12:06Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-droits-de-douane-les-etats-unis-et-la-chine-prolongent-la-tr-ve-jusqu-juillet-prochain",
+      "title": "Droits de douane: les Etats-Unis et la Chine prolongent la trêve jusqu'à juillet prochain",
+      "link": "https://fr.hespress.com/501663-droits-de-douane-les-etats-unis-et-la-chine-prolongent-la-treve-jusqua-juillet-prochain.html",
+      "description": "Les États-Unis et la Chine vont prolonger jusqu’au 10 juillet prochain la trêve concernant les droits de douane qu’ils s’appliquent réciproquement, a annoncé mercredi sur le réseau social X le secrétaire américain au Trésor, Scott Bessent. Les deux premières puissances économiques mondiales s’étaient entendues pour suspendre un certain nombre de surtaxes avec une brève guerre […] The post Droits de douane: les Etats-Unis et la Chine prolongent la trêve jusqu'à juillet prochain appeared first on ",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-23T23:52:24Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73442312-26-vuln-rabilit-critique-affectant-mongodb-ops-manager",
       "title": "73442312/26 - Vulnérabilité critique affectant MongoDB Ops Manager",
@@ -37,19 +63,6 @@
       "published": "2026-12-23T23:12:25Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية",
-      "link": "https://www.hespress.com/%d9%82%d8%a8%d9%84-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d8%a7%d9%84%d8%a2%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%af%d8%a7%d8%a8%d9%8a%d8%b1-%d8%a3%d9%85%d9%86-1860735.html",
-      "description": "شرعت المصالح الجبائية والضريبية بالمغرب في اتخاذ تدابير وإجراءات احترازية لتعزيز أمن منصاتها الرقمية وحماية المعطيات الشخصية والمالية للمستخدمين، في سياق معطيات تتعلق برصد تهديدات وهجمات سيبرانية استدعت تعليقا مؤقتا لبعض الخدمات الإلكترونية خلال ساعات الليل. وتشير المعطيات التي حصلت عليها جريدة هسبريس الإلكترونية إلى أن هذه التدابير شملت توقفا مؤقتا لخدمة “GID Fournisseurs” التابعة […] The post قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية appeared first on Hespress - ",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-23T22:48:29Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
@@ -105,32 +118,6 @@
       "type": "news"
     },
     {
-      "id": "hespress-fr-grand-stade-de-tanger-un-march-de-plus-de-5-2-millions-de-dh-pour-assurer-la-s-curit-du-site",
-      "title": "Grand Stade de Tanger : un marché de plus de 5,2 millions de DH pour assurer la sécurité du site",
-      "link": "https://fr.hespress.com/501633-grand-stade-de-tanger-un-marche-de-plus-de-52-millions-de-dh-pour-assurer-la-securite-du-site.html",
-      "description": "La société Tanger Région Aménagements Sportifs a lancé un appel d’offres pour assurer la surveillance du Grand Stade de Tanger et de ses trois terrains d’entraînement annexes. Le coût annuel de cette prestation est estimé à plus de 5,2 millions de dirhams, pour un contrat renouvelable pouvant atteindre trois années consécutives. Le dispositif de sécurité […] The post Grand Stade de Tanger : un marché de plus de 5,2 millions de DH pour assurer la sécurité du site appeared first on Hespress França",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-23T18:16:36Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-industrie-de-d-fense-le-maroc-pr-voit-la-cr-ation-d-une-agence-nationale-d-di-e",
-      "title": "Industrie de défense : Le Maroc prévoit la création d’une agence nationale dédiée",
-      "link": "https://fr.hespress.com/501619-industrie-de-defense-le-maroc-prevoit-la-creation-dune-agence-nationale-dediee.html",
-      "description": "Le Maroc entend se doter d’un nouvel instrument institutionnel pour accélérer le développement de son industrie de défense et de sécurité. Le gouvernement prévoit la création d’une agence publique chargée de coordonner la stratégie nationale dans ce domaine, d’accompagner les investissements et de favoriser l’émergence d’un tissu industriel et technologique capable de répondre aux besoins […] The post Industrie de défense : Le Maroc prévoit la création d’une agence nationale dédiée appeared firs",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-23T18:07:07Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
       "id": "lavieeco-bank-al-maghrib-et-l-administration-de-la-d-fense-nationale-s-unissent-contre-les-cybermenaces",
       "title": "Bank Al-Maghrib et l’Administration de la Défense nationale s’unissent contre les cybermenaces",
       "link": "https://www.lavieeco.com/argent/banques/bank-al-maghrib-et-ladministration-de-la-defense-nationale-sunissent-contre-les-cybermenaces/",
@@ -152,19 +139,6 @@
       "sourceKey": "hespress-en",
       "category": "morocco",
       "published": "2026-12-23T17:11:45Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-coop-ration-s-curitaire-abdellatif-hammouchi-re-oit-une-d-l-gation-de-haut-niveau-du-kowe-t-raba",
-      "title": "Coopération sécuritaire : Abdellatif Hammouchi reçoit une délégation de haut niveau du Koweït à Rabat",
-      "link": "https://fr.hespress.com/501637-cooperation-securitaire-abdellatif-hammouchi-recoit-une-delegation-de-haut-niveau-du-koweit-a-rabat.html",
-      "description": "Le directeur général de la Sûreté nationale et de la Surveillance du territoire (DGSN-DGST), Abdellatif Hammouchi, a reçu mercredi à Rabat le général Ibrahim Abdullah Al-Muzain, responsable par intérim du service de sécurité de l’État et directeur général du renseignement national du Koweït. Les discussions ont porté sur le renforcement de la coopération en matière […] The post Coopération sécuritaire : Abdellatif Hammouchi reçoit une délégation de haut niveau du Koweït à Rabat appeared first on",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-23T17:10:22Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
