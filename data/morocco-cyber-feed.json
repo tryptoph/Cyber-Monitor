@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-24T18:55:11Z",
+  "generatedAt": "2026-12-25T06:22:53Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-en-bank-al-maghrib-says-it-maintains-permanent-cyber-vigilance-as-threats-mount-in-europe",
+      "title": "Bank Al-Maghrib says it maintains permanent cyber vigilance as threats mount in Europe",
+      "link": "https://en.hespress.com/151743-bank-al-maghrib-says-it-maintains-permanent-cyber-vigilance-as-threats-mount-in-europe.html",
+      "description": "Morocco’s central bank said Thursday that its monitoring of cybersecurity threats is part of a permanent surveillance mechanism rather than an exceptional measure linked to the year-end holiday period, as European authorities warn of potential disruptions. “Bank Al-Maghrib attaches particular importance to cybersecurity vigilance and the continuity of banking services amid evolving threats and the […] The post Bank Al-Maghrib says it maintains permanent cyber vigilance as threats mount in Europe",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-24T20:02:45Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-iran-president-strongly-rejects-french-cyberattack-accusations",
+      "title": "Iran president 'strongly rejects' French cyberattack accusations",
+      "link": "https://en.hespress.com/151747-iran-president-strongly-rejects-french-cyberattack-accusations.html",
+      "description": "Iranian President Masoud Pezeshkian denied his country’s involvement in any cyberattacks targeting France during a conversation with his French counterpart Emmanuel Macron, his office said on Thursday. “Iran strongly rejects allegations of cyberattacks attributed to Iran against targets in France, deeming them baseless and unfounded,” Pezeshkian told Macron, according to the Iranian presidency. “The Islamic […] The post Iran president 'strongly rejects' French cyberattack accusations appeared fi",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-24T19:42:56Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73562412-26-vuln-rabilit-s-critiques-activement-exploit-es-affectant-trellix-hx",
       "title": "73562412/26 - Vulnérabilités critiques activement exploitées affectant Trellix HX",
@@ -154,58 +180,6 @@
       "published": "2026-12-24T18:55:10Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "طهران تنفي هجمات إلكترونية ضد فرنسا",
-      "link": "https://www.hespress.com/%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d9%86%d9%81%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9-%d8%b6%d8%af-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-1861046.html",
-      "description": "جدد الرئيس الإيراني مسعود بيزشكيان خلال اتصال مع نظيره الفرنسي إيمانويل ماكرون نفي ضلوع بلاده في أي هجمات إلكترونية استهدفت فرنسا، وفق ما أفادت الرئاسة الإيرانية الخميس. وقال بيزشكيان لماكرون، بحسب الرئاسة الإيرانية، إن “إيران ترفض بشدة الاتهامات الموجّهة إليها بشنّ هجمات إلكترونية على أهداف في فرنسا، وتعتبرها ادعاءات لا أساس لها ولا سند”، مضيفا […] The post طهران تنفي هجمات إلكترونية ضد فرنسا appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-24T18:02:52Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "بنك المغرب: اليقظة السيبرانية \"دائمة\" وليست إجراءً ظرفيا مرتبطا بنهاية السنة",
-      "link": "https://www.hespress.com/%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%8a%d9%82%d8%b8%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d8%af%d8%a7%d8%a6%d9%85%d8%a9-%d9%88-1861059.html",
-      "description": "أكد بنك المغرب أن يقظته إزاء المخاطر السيبرانية “عمل متواصل لا تمليه ظرفية نهاية السنة”، في وقت تتطور فيه التهديدات ويتزايد استعمال الخدمات البنكية الرقمية. ويأتي هذا التأكيد غداة توقيعه في الرباط اتفاقية شراكة مع إدارة الدفاع الوطني لتعزيز المرونة السيبرانية للقطاع البنكي بالمملكة. وقال مصدر رسمي من البنك المركزي المغربي، لهسبريس، اليوم الخميس: “يولي […] The post بنك المغرب: اليقظة السيبرانية \"دائمة\" وليست إجراءً ظرفيا مرتبطا بنهاية السنة appeared first on Hespress - هسبريس جريدة إلكترونية مغرب",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-24T18:00:54Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "الكويت تعلن اعتراض مسيّرات \"معادية\"",
-      "link": "https://www.hespress.com/%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d8%b6-%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9%d8%a7%d8%af%d9%8a%d8%a9-1861039.html",
-      "description": "أعلنت الكويت، التي تعرضت لسلسلة ضربات إيرانية في إطار الحرب في الشرق الأوسط، أنها تتصدى الخميس لهجمات بطائرات مسيّرة. وقال الجيش في بيان على منصة إكس “تتصدى حاليا الدفاعات الجوية الكويتية لهجمات طائرات مسيرة معادية”. The post الكويت تعلن اعتراض مسيّرات \"معادية\" appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-24T17:28:13Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "سرقة الأفكار تحبط التمويل التعاوني",
-      "link": "https://www.hespress.com/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d9%83%d8%a7%d8%b1-%d8%aa%d8%ad%d8%a8%d8%b7-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86%d9%8a-1860954.html",
-      "description": "كشفت دراستان أكاديميتان عن معيقات تواجه انتشار التمويل التعاوني (Crowdfunding) بالمغرب، من بينها مخاوف حاملي المشاريع من سرقة أفكارهم واستغلالها وتسريب معطياتهم الشخصية، فضلا عن هواجس مرتبطة بموثوقية المنصات الرقمية المكلفة بجمع الأموال وتدبيرها، على الرغم من تأطير هذا النشاط بموجب القانون رقم 15.18 المتعلق بالتمويل التعاوني الذي أرسى إطارا تنظيميا ورقابيا لتأمين المعاملات وتعزيز […] The post سرقة الأفكار تحبط التمويل التعاوني appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-24T17:14:09Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
