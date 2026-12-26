@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-26T06:10:03Z",
+  "generatedAt": "2026-12-26T13:24:27Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-ar-item",
+      "title": "قبل ولوج \"ناسداك\" .. شركة أمريكية للأمن السيبراني تستقطب مزوار والشامي",
+      "link": "https://www.hespress.com/%d9%82%d8%a8%d9%84-%d9%88%d9%84%d9%88%d8%ac-%d9%86%d8%a7%d8%b3%d8%af%d8%a7%d9%83-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84-1861751.html",
+      "description": "التحق صلاح الدين مزوار، وزير الشؤون الخارجية والتعاون ووزير الاقتصاد والمالية الأسبق، وأحمد رضا الشامي، وزير الصناعة والتجارة والتكنولوجيات الحديثة الأسبق، بمجلس إدارة الشركة الأمريكية “ناوريس كوانتوم بروتوكول” (Naoris Quantum Protocol)، المتخصصة في تطوير حلول الأمن السيبراني والتشفير المقاوم لمخاطر الحوسبة الكمية، في خضم استعداداتها لجمع تمويلات تصل إلى 24 مليون دولار عبر طرح عمومي […] The post قبل ولوج \"ناسداك\" .. شركة أمريكية للأمن السيبراني تستقطب مزوار والشامي appeared first on Hespress - ه",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-26T12:00:18Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-ar-item",
+      "title": "الاتحاد الإفريقي يدين هجوم بحيرة تشاد",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%8a%d8%af%d9%8a%d9%86-%d9%87%d8%ac%d9%88%d9%85-%d8%a8%d8%ad%d9%8a%d8%b1%d8%a9-%d8%aa%d8%b4%d8%a7%d8%af-1861721.html",
+      "description": "أدان الاتحاد الإفريقي الهجوم الذي شنته جماعة بوكو حرام على دورية للجيش التشادي في منطقة بحيرة تشاد، وأسفر عن مقتل 56 جنديا وإصابة 145 آخرين، داعيا إلى تعزيز التعاون الإقليمي وتنسيق الجهود لمواجهة التهديدات الإرهابية في المنطقة. وأعرب رئيس مفوضية الاتحاد الإفريقي محمود علي يوسف، في بيان صدر اليوم السبت، عن تعازيه للسلطات والشعب التشادي […] The post الاتحاد الإفريقي يدين هجوم بحيرة تشاد appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "source": "Hespress Arabic",
+      "sourceKey": "hespress-ar",
+      "category": "morocco",
+      "published": "2026-12-26T11:33:12Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73682512-26-vuln-rabilit-critique-d-ex-cution-de-code-distance-affectant-adminer",
       "title": "73682512/26 - Vulnérabilité critique d’exécution de code à distance affectant Adminer",
@@ -63,45 +89,6 @@
       "published": "2026-12-26T06:10:02Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-caisses-de-retraite-un-risque-pour-les-fonds-obligataires",
-      "title": "Caisses de retraite : un risque pour les fonds obligataires",
-      "link": "https://fr.hespress.com/494772-caisses-de-retraite-un-risque-pour-les-fonds-obligataires.html",
-      "description": "Les organismes de retraite du Royaume détiennent 37,3 milliards de dollars de réserves et 27 % de l’actif net des OPCVM. Dans son rapport pays 2026, la Banque africaine de développement avertit que les déséquilibres structurels de certains régimes menacent leur viabilité, avec des répercussions possibles sur le marché des capitaux. Quand on parle de […] The post Caisses de retraite : un risque pour les fonds obligataires appeared first on Hespress Français - Actualités du Maroc .",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-26T00:15:59Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-cybercriminalit-l-onu-presse-les-etats-ratifier-son-trait",
-      "title": "Cybercriminalité : l'ONU presse les Etats à ratifier son traité",
-      "link": "https://fr.hespress.com/501799-cybercriminalite-lonu-presse-les-etats-a-ratifier-son-traite.html",
-      "description": "Les pays doivent de toute urgence sensibiliser la population aux dangers de la fraude en ligne, du recrutement illicite et de la traite des êtres humains, et renforcer leur coopération pour lutter contre ces menaces transfrontalières, a estimé l’Office des Nations Unies contre la drogue et le crime (ONUDC). A la Journée internationale contre la […] The post Cybercriminalité : l'ONU presse les Etats à ratifier son traité appeared first on Hespress Français - Actualités du Maroc .",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-25T22:10:31Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-cybers-curit-l-ia-acc-l-re-les-cyberattaques-et-puise-les-quipes-de-d-fense",
-      "title": "Cybersécurité : l’IA accélère les cyberattaques et épuise les équipes de défense",
-      "link": "https://fr.hespress.com/501857-cybersecurite-lia-accelere-les-cyberattaques-et-epuise-les-equipes-de-defense.html",
-      "description": "La multiplication des attaques assistées par l’IA met les professionnels de la cybersécurité sous pression. Face à des pirates toujours plus rapides, les entreprises doivent aussi faire face à des années de retards technologiques et de failles accumulées. La cybersécurité traverse une période de fortes tensions. Selon une analyse, l’intelligence artificielle donne aux cybercriminels de […] The post Cybersécurité : l’IA accélère les cyberattaques et épuise les équipes de défense appeared first on",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-25T20:49:30Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
