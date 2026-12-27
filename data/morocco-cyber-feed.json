@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-26T22:00:29Z",
+  "generatedAt": "2026-12-27T05:58:09Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,19 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-le-maroc-en-t-te-des-pays-b-n-ficiaires-des-allocations-familiales-fran-aises",
+      "title": "Le Maroc en tête des pays bénéficiaires des allocations familiales françaises",
+      "link": "https://fr.hespress.com/501972-le-maroc-en-tete-des-pays-beneficiaires-des-allocations-familiales-francaises.html",
+      "description": "Le Maroc arrive en tête des pays non européens bénéficiaires des allocations familiales versées par les organismes français de sécurité sociale aux familles résidant en dehors de l’Union européenne, de l’Espace économique européen et de la Suisse. En 2025, quelque 3.738 familles établies dans le Royaume ont bénéficié de ces prestations, selon de récentes données […] The post Le Maroc en tête des pays bénéficiaires des allocations familiales françaises appeared first on Hespress Français - Actual",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-27T00:10:29Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73682512-26-vuln-rabilit-critique-d-ex-cution-de-code-distance-affectant-adminer",
       "title": "73682512/26 - Vulnérabilité critique d’exécution de code à distance affectant Adminer",
