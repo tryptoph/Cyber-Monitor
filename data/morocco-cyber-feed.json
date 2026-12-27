@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-27T05:58:09Z",
+  "generatedAt": "2026-12-27T13:34:57Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -14,14 +14,40 @@
   ],
   "items": [
     {
-      "id": "hespress-fr-le-maroc-en-t-te-des-pays-b-n-ficiaires-des-allocations-familiales-fran-aises",
-      "title": "Le Maroc en tête des pays bénéficiaires des allocations familiales françaises",
-      "link": "https://fr.hespress.com/501972-le-maroc-en-tete-des-pays-beneficiaires-des-allocations-familiales-francaises.html",
-      "description": "Le Maroc arrive en tête des pays non européens bénéficiaires des allocations familiales versées par les organismes français de sécurité sociale aux familles résidant en dehors de l’Union européenne, de l’Espace économique européen et de la Suisse. En 2025, quelque 3.738 familles établies dans le Royaume ont bénéficié de ces prestations, selon de récentes données […] The post Le Maroc en tête des pays bénéficiaires des allocations familiales françaises appeared first on Hespress Français - Actual",
+      "id": "hespress-en-spain-to-end-ceuta-migration-emergency-with-more-than-4-400-unaccompanied-minors-still-in-care",
+      "title": "Spain to end Ceuta migration emergency with more than 4,400 unaccompanied minors still in care",
+      "link": "https://en.hespress.com/151832-spain-to-end-ceuta-migration-emergency-with-more-than-4400-unaccompanied-minors-still-in-care.html",
+      "description": "Spain will end the migration-related national security emergency declared in Ceuta on December 31, despite more than 4,400 unaccompanied migrant children remaining in the Spanish enclave bordering Morocco. Spanish Territorial Policy Minister Ángel Víctor Torres said authorities had achieved 85% of the objectives established when exceptional measures were introduced on August 25. From January 1, […] The post Spain to end Ceuta migration emergency with more than 4,400 unaccompanied minors still in",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-27T13:00:08Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-netherlands-plans-legal-changes-affecting-moroccan-families-receiving-child-benefits",
+      "title": "Netherlands plans legal changes affecting Moroccan families receiving child benefits",
+      "link": "https://en.hespress.com/151830-netherlands-plans-legal-changes-affecting-moroccan-families-receiving-child-benefits.html",
+      "description": "The Netherlands is preparing to amend the legal framework governing cross-border family benefits, with proposed changes affecting, among others, Moroccan families whose social security entitlements stem from a bilateral agreement signed between the two countries in 1972. The agreement allows certain family benefits to be paid directly to individuals in Morocco who are responsible for […] The post Netherlands plans legal changes affecting Moroccan families receiving child benefits appeared first ",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-27T11:40:42Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-des-milliers-de-manifestants-tel-aviv-contre-le-gouvernement-violents-heurts-avec-la-police",
+      "title": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, violents heurts avec la police",
+      "link": "https://fr.hespress.com/501983-des-milliers-de-manifestants-a-tel-aviv-contre-le-gouvernement-violents-heurts-avec-la-police.html",
+      "description": "Une nouvelle mobilisation à l’appel de l’ancien Premier ministre Benjamin Netanyahu contre le nouveau gouvernement de Gadi Eisenkot a tourné à l’affrontement samedi soir à Tel-Aviv, faisant 31 blessés parmi les policiers. Le nouveau chef du gouvernement a convoqué une réunion d’urgence du Conseil de sécurité nationale dimanche, au lendemain de ce troisième samedi de […] The post Des milliers de manifestants à Tel-Aviv contre le gouvernement, violents heurts avec la police appeared first on Hespr",
       "source": "Hespress Français",
       "sourceKey": "hespress-fr",
       "category": "morocco",
-      "published": "2026-12-27T00:10:29Z",
+      "published": "2026-12-27T08:33:16Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
@@ -271,19 +297,6 @@
       "published": "2026-12-24T18:55:10Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "lavieeco-innovation-financi-re-le-morocco-fintech-center-lance-ses-rencontres-r-gionales",
-      "title": "Innovation financière : Le Morocco Fintech Center lance ses rencontres régionales",
-      "link": "https://www.lavieeco.com/argent/innovation-financiere-le-morocco-fintech-center-lance-ses-rencontres-regionales/",
-      "description": "La première escale dans la ville ocre a constitué un espace d’échange et de concertation entre les acteurs institutionnels, financiers, entrepreneuriaux et académiques de la région, autour des opportunités offertes par les solutions fintech et des perspectives de développement de cet écosystème à l’échelle territoriale. L’article Innovation financière : Le Morocco Fintech Center lance ses rencontres régionales est apparu en premier sur La Vie éco .",
-      "source": "La Vie Eco",
-      "sourceKey": "lavieeco",
-      "category": "morocco",
-      "published": "2026-12-24T15:37:28Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
