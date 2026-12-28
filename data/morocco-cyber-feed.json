@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-27T22:26:33Z",
+  "generatedAt": "2026-12-28T06:53:59Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -14,27 +14,14 @@
   ],
   "items": [
     {
-      "id": "hespress-ar-item",
-      "title": "تعادل الدفاع الحسني ونهضة بركان",
-      "link": "https://www.hespress.com/%d8%aa%d8%b9%d8%a7%d8%af%d9%84-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%8a-%d9%88%d9%86%d9%87%d8%b6%d8%a9-%d8%a8%d8%b1%d9%83%d8%a7%d9%86-1862648.html",
-      "description": "حسم التعادل السلبي مواجهة الدفاع الحسني الجديدي وضيفه نهضة بركان، التي جمعتهما مساء اليوم الأحد بملعب العبدي بالجديدة، لحساب الجولة 12 من البطولة الوطنية الاحترافية لكرة القدم. وعرفت المباراة محاولات متبادلة من الطرفين للوصول إلى الشباك، غير أن غياب النجاعة الهجومية وتألق الخطوط الدفاعية أبقيا النتيجة على حالها، لتنتهي المواجهة دون أهداف، ويكتفي كل فريق […] The post تعادل الدفاع الحسني ونهضة بركان appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-27T22:10:14Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-isra-l-une-centaine-de-personnes-arr-t-es-apr-s-de-nouvelles-meutes",
-      "title": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes",
-      "link": "https://fr.hespress.com/502009-israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes.html",
-      "description": "Environ 100 personnes ont été interpellées samedi soir à Tel-Aviv lors d’émeutes ayant émaillé une nouvelle manifestation antigouvernementale organisée à l’appel du chef de l’opposition Benjamin Netanyahu, le Premier ministre Gadi Eisenkot promettant « la fermeté » face à la violence. Au lendemain de ces heurts, Eisenkot s’est entretenu avec son ministre de la Sécurité intérieure Yaïr […] The post Israël : une centaine de personnes arrêtées après de nouvelles émeutes appeared first on Hespress F",
+      "id": "hespress-fr-le-minist-re-de-la-culture-d-ment-tout-lien-avec-la-pol-mique-autour-des-concerts-du-rappeur-tot",
+      "title": "Le ministère de la Culture dément tout lien avec la polémique autour des concerts du rappeur \"Toto\"",
+      "link": "https://fr.hespress.com/502028-le-ministere-de-la-culture-dement-tout-lien-avec-la-polemique-autour-des-concerts-du-rappeur-toto.html",
+      "description": "Le ministère de la Jeunesse, de la Culture et des Sports a démenti tout lien avec le concert attribué au rappeur marocain Taha Fahsi, connu sous le nom de « Toto », affirmant n’avoir organisé ni soutenu aucune soirée artistique de l’artiste. Cette mise au point intervient après la circulation de photos et de vidéos associées au […] The post Le ministère de la Culture dément tout lien avec la polémique autour des concerts du rappeur \"Toto\" appeared first on Hespress Français - Actualités du Maroc",
       "source": "Hespress Français",
       "sourceKey": "hespress-fr",
       "category": "morocco",
-      "published": "2026-12-27T15:13:59Z",
+      "published": "2026-12-27T22:33:08Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
