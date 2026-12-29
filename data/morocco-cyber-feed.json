@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-28T22:39:24Z",
+  "generatedAt": "2026-12-29T07:21:49Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-belgique-la-wallonie-bruxelles-touch-e-par-un-incident-majeur-de-cybers-curit",
+      "title": "Belgique : la Wallonie-Bruxelles touchée par un \"incident majeur\" de cybersécurité",
+      "link": "https://fr.hespress.com/502088-belgique-la-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite.html",
+      "description": "La Fédération Wallonie-Bruxelles fait face à un “incident majeur” de cybersécurité, détecté dimanche, a annoncé le cabinet de la ministre-présidente de la Fédération Elisabeth Degryse. Cet incident, a précisé la même source perturbe le fonctionnement de plusieurs infrastructures informatiques et entraîne l’indisponibilité ou des difficultés d’accès à différents services. Les équipes techniques et de sécurité […] The post Belgique : la Wallonie-Bruxelles touchée par un \"incident majeur\" de cybers",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-29T04:22:12Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-mondial-2030-l-aips-afrique-soutient-la-candidature-du-maroc-pour-accueillir-la-finale",
+      "title": "Mondial 2030 : l’AIPS Afrique soutient la candidature du Maroc pour accueillir la finale",
+      "link": "https://fr.hespress.com/502115-mondial-2030-laips-afrique-soutient-la-candidature-du-maroc-pour-accueillir-la-finale.html",
+      "description": "L’Association internationale de la presse sportive (AIPS Afrique) a exprimé son soutien à la candidature du Maroc pour accueillir la finale de la Coupe du monde 2030. Dans un communiqué publié ce lundi 28 décembre, l’instance dénonce les discours jugés paternalistes de certains médias espagnols et défend le droit du Royaume à être considéré comme […] The post Mondial 2030 : l’AIPS Afrique soutient la candidature du Maroc pour accueillir la finale appeared first on Hespress Français - Actualités ",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-28T23:58:14Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73712812-26-vuln-rabilit-s-critiques-dans-rsa-authentication-manager",
       "title": "73712812/26 - Vulnérabilités critiques dans RSA Authentication Manager",
@@ -53,14 +79,14 @@
       "type": "news"
     },
     {
-      "id": "hespress-ar-item",
-      "title": "رغم الهجوم العسكري الأمريكي .. رئيس كوبا يتمسك بالتفاهم مع واشنطن",
-      "link": "https://www.hespress.com/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%b1%d8%a6%d9%8a%d8%b3-%d9%83%d9%88%d8%a8%d8%a7-1863150.html",
-      "description": "أكد الرئيس الكوبي ميغيل دياز كانيل برموديز أن بلاده لم تدخل في أي حوار مع الولايات المتحدة عقب الهجوم العسكري الأمريكي على منشأة عسكرية وحوض لبناء السفن في ميناء هافانا، مشددا في الوقت ذاته على استعداد كوبا الدائم للتوصل إلى تفاهم مع واشنطن، رغم تصاعد التوتر بين البلدين. وقال دياز كانيل، اليوم الاثنين، خلال مشاركته […] The post رغم الهجوم العسكري الأمريكي .. رئيس كوبا يتمسك بالتفاهم مع واشنطن appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
+      "id": "hespress-en-un-security-council-to-hold-emergency-meeting-on-cuba",
+      "title": "UN Security Council to hold emergency meeting on Cuba",
+      "link": "https://en.hespress.com/151922-un-security-council-to-hold-emergency-meeting-on-cuba.html",
+      "description": "An emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday at 1500 GMT, the Russian Mission to the United Nations said. “Tomorrow, December 29, at 10:00 a.m. New York time (6:00 p.m. Moscow time), the UN Security Council will hold an emergency meeting […] The post UN Security Council to hold emergency meeting on Cuba appeared first on HESPRESS English - Morocco News .",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
       "category": "morocco",
-      "published": "2026-12-28T20:42:29Z",
+      "published": "2026-12-28T22:38:07Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
