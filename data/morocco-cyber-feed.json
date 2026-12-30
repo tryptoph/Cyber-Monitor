@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-29T20:07:05Z",
+  "generatedAt": "2026-12-30T06:46:42Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,32 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-chambre-des-conseillers-approbation-de-deux-projets-de-loi-relatifs-au-domaine-militaire",
+      "title": "Chambre des conseillers : Approbation de deux projets de loi relatifs au domaine militaire",
+      "link": "https://fr.hespress.com/502302-chambre-des-conseillers-approbation-de-deux-projets-de-loi-relatifs-au-domaine-militaire.html",
+      "description": "La Chambre des conseillers a approuvé à l’unanimité, lors d’une séance tenue, mardi, deux projets de loi relatifs au domaine militaire. Il s’agit du projet de loi N°83.26 portant création de l’Agence marocaine de l’Industrie de défense et de sécurité (DIFAA) et du projet de loi N°84.26 modifiant et complétant la loi N°10.20 relative aux […] The post Chambre des conseillers : Approbation de deux projets de loi relatifs au domaine militaire appeared first on Hespress Français - Actualités du Maroc",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-30T04:22:26Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-en-us-takes-heat-at-un-security-council-over-strikes-on-cuba",
+      "title": "US takes heat at UN Security Council over strikes on Cuba",
+      "link": "https://en.hespress.com/151985-us-takes-heat-at-un-security-council-over-strikes-on-cuba.html",
+      "description": "The United States faced broad criticism Tuesday at an emergency UN Security Council meeting, with both Russia and China denouncing Washington’s Cuba strikes while the US envoy defended the bombing. Addressing the US envoy and other officials, Cuba’s representative to the United Nations accused Washington of seriously endangering regional and international security with its “criminal […] The post US takes heat at UN Security Council over strikes on Cuba appeared first on HESPRESS English - Morocc",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-29T23:17:09Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73802912-26-vuln-rabilit-s-affectant-des-produits-f5",
       "title": "73802912/26 - Vulnérabilités affectant des produits F5",
@@ -157,10 +183,23 @@
       "type": "news"
     },
     {
+      "id": "hespress-en-spain-to-keep-ceuta-migrant-shelters-open-until-february-despite-end-of-emergency-system",
+      "title": "Spain to keep Ceuta migrant shelters open until February despite end of emergency system",
+      "link": "https://en.hespress.com/151966-spain-to-keep-ceuta-migrant-shelters-open-until-february-despite-end-of-emergency-system.html",
+      "description": "Spain will keep several temporary migrant shelters in Ceuta operational until February 28, despite ending the unified command system established in August to manage the city’s migration crisis. Government delegate David de la Encina said the remaining facilities would continue operating under an emergency authorization issued by Spain’s Ministry of Inclusion, Social Security and Migration. […] The post Spain to keep Ceuta migrant shelters open until February despite end of emergency system appea",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2026-12-29T19:59:47Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
       "id": "lavieeco-industrie-de-d-fense-la-chambre-des-conseillers-valide-la-cr-ation-de-l-agence-difaa",
       "title": "Industrie de défense : La Chambre des conseillers valide la création de l’agence DIFAA",
       "link": "https://www.lavieeco.com/au-royaume/industrie-de-defense-la-chambre-des-conseillers-valide-la-creation-de-lagence-difaa/",
-      "description": "La Chambre des conseillers a adopté à l’unanimité le projet de loi portant création de l’Agence marocaine de l’Industrie de défense et de sécurité (DIFAA), ainsi qu’un second texte élargissant le cadre réglementaire aux technologies émergentes, notamment les drones, l’intelligence artificielle et la cyberdéfense. L’article Industrie de défense : La Chambre des conseillers valide la création de l’agence DIFAA est apparu en premier sur La Vie éco .",
+      "description": "La Chambre des conseillers a adopté à l’unanimité le projet de loi portant création de l’agence marocaine de l’industrie de défense et de sécurité (DIFAA), ainsi qu’un second texte élargissant le cadre réglementaire aux technologies émergentes, notamment les drones, l’intelligence artificielle et la cyberdéfense. L’article Industrie de défense : La Chambre des conseillers valide la création de l’agence DIFAA est apparu en premier sur La Vie éco .",
       "source": "La Vie Eco",
       "sourceKey": "lavieeco",
       "category": "morocco",
@@ -178,32 +217,6 @@
       "sourceKey": "hespress-en",
       "category": "morocco",
       "published": "2026-12-29T19:00:35Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-en-trump-s-un-ambassador-insists-strike-on-cuba-was-to-protect-us",
-      "title": "Trump's UN ambassador insists strike on Cuba was to protect US",
-      "link": "https://en.hespress.com/151959-trumps-un-ambassador-insists-strike-on-cuba-was-to-protect-us.html",
-      "description": "US ambassador Mike Waltz told the UN Security Council on Tuesday that President Donald Trump struck Cuba to protect the US homeland. In a fiery response after criticism from countries like Russia and China that called for a halt in further US action, Waltz charged that Cuba was stockpiling dangerous technology and that Trump “will […] The post Trump's UN ambassador insists strike on Cuba was to protect US appeared first on HESPRESS English - Morocco News .",
-      "source": "Hespress English",
-      "sourceKey": "hespress-en",
-      "category": "morocco",
-      "published": "2026-12-29T18:32:57Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-br-sil-hakim-ziyech-devrait-poursuivre-son-aventure-avec-botafogo",
-      "title": "Brésil : Hakim Ziyech devrait poursuivre son aventure avec Botafogo",
-      "link": "https://fr.hespress.com/502266-bresil-hakim-ziyech-devrait-poursuivre-son-aventure-avec-botafogo.html",
-      "description": "Alors que l’avenir de Hakim Ziyech semblait incertain après la relégation de Botafogo en deuxième division brésilienne, le milieu offensif marocain pourrait finalement rester au sein du club. Son nom ne figure pas sur la liste des joueurs que la formation brésilienne souhaite mettre sur le marché, malgré ses difficultés financières. Le scénario d’un départ […] The post Brésil : Hakim Ziyech devrait poursuivre son aventure avec Botafogo appeared first on Hespress Français - Actualités du Maroc .",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-29T18:16:49Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
