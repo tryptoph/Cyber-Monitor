@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-30T19:42:15Z",
+  "generatedAt": "2026-12-31T06:45:02Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,58 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-fr-isra-l-netanyahou-refuse-de-quitter-la-r-sidence-du-premier-ministre",
+      "title": "Israël : Netanyahou refuse de quitter la résidence du Premier ministre",
+      "link": "https://fr.hespress.com/502365-israel-netanyahou-refuse-de-quitter-la-residence-du-premier-ministre.html",
+      "description": "Benyamin Netanyahou tarde à libérer le logement officiel du Premier ministre israélien, qu’il continue d’occuper après sa défaite électorale. En cause, des travaux de rénovation et de sécurisation dans sa résidence privée à Jérusalem, dont le calendrier reste toutefois incertain. Malgré son départ du pouvoir à l’issue des élections législatives de fin octobre, Benyamin Netanyahou […] The post Israël : Netanyahou refuse de quitter la résidence du Premier ministre appeared first on Hespress França",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-31T04:22:50Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-plaques-d-immatriculation-les-propri-taires-de-v-hicules-utilis-s-en-circulation-internationale-",
+      "title": "Plaques d'immatriculation : Les propriétaires de véhicules utilisés en circulation internationale appelés à se conformer au nouveau modèle unifié avant le 31 décembre 2026",
+      "link": "https://fr.hespress.com/502397-plaques-dimmatriculation-les-proprietaires-de-vehicules-utilises-en-circulation-internationale-appeles-a-se-conformer-au-nouveau-modele-unifie-avant-le-31-decembre-2026.html",
+      "description": "L’Agence nationale de la sécurité routière (NARSA) a rappelé aux propriétaires de véhicules à moteur immatriculés dans la série normale et utilisés en circulation internationale de remplacer leurs plaques d’immatriculation par le nouveau modèle unifié avant le 31 décembre 2026. Dans un communiqué, l’Agence insiste sur la nécessité de se conformer aux dispositions de l’arrêté […] The post Plaques d'immatriculation : Les propriétaires de véhicules utilisés en circulation internationale appelés à s",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-31T02:54:48Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-s-il-vous-pla-t-ne-venez-pas",
+      "title": "« S’il vous plaît, ne venez pas ! »",
+      "link": "https://fr.hespress.com/502387-sil-vous-plait-ne-venez-pas.html",
+      "description": "L’un des bienfaits de l’indépendance, c’est que certains Français en sont aujourd’hui réduits à nous menacer de ne plus venir au Maroc, après que nos grands-parents ont passé quarante-quatre ans à essayer de les convaincre de partir. J’ai lu deux fois la pétition publiée mercredi matin par le journal français *Libération*. Une première fois pour […] The post « S’il vous plaît, ne venez pas ! » appeared first on Hespress Français - Actualités du Maroc .",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-30T22:10:56Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-ch-ques-de-garantie-le-pjd-r-clame-des-mesures-pour-prot-ger-les-patients",
+      "title": "Chèques de garantie : le PJD réclame des mesures pour protéger les patients",
+      "link": "https://fr.hespress.com/502304-cheques-de-garantie-le-pjd-reclame-des-mesures-pour-proteger-les-patients.html",
+      "description": "Le ministre de la Santé et de la Protection sociale, Youns Bjijou, a été interpellé au sujet des chèques de garantie que certaine cliniques privées demandent aux patients avant une opération dans l’attente du remboursement par les organismes d’assurance maladie. Dans une question écrite adressée au ministre, le député Mohamed Bouzidane El Yadri, du parti […] The post Chèques de garantie : le PJD réclame des mesures pour protéger les patients appeared first on Hespress Français - Actualités du Ma",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2026-12-30T22:08:05Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73903012-26-exploitation-active-de-deux-vuln-rabilit-s-critiques-dans-systancia",
       "title": "73903012/26 - Exploitation active de deux vulnérabilités critiques dans Systancia…",
@@ -126,19 +178,6 @@
       "sourceKey": "hespress-en",
       "category": "morocco",
       "published": "2026-12-30T18:31:39Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-andrea-bocelli-en-concert-au-th-tre-royal-de-rabat-le-14-janvier",
-      "title": "Andrea Bocelli en concert au Théâtre Royal de Rabat le 14 janvier",
-      "link": "https://fr.hespress.com/502354-andrea-bocelli-en-concert-au-theatre-royal-de-rabat-le-14-janvier.html",
-      "description": "Le Théâtre Royal de Rabat accueillera, le 14 janvier prochain, le Maestro Andrea Bocelli pour l’unique date de sa tournée mondiale « Romanza – 30th Anniversary World Tour » au Maroc, accompagné par l’Orchestre Symphonique Royal. Cette rencontre avec l’une des grandes voix de la scène internationale s’inscrit dans la célébration des 30 ans de l’album Romanza, […] The post Andrea Bocelli en concert au Théâtre Royal de Rabat le 14 janvier appeared first on Hespress Français - Actualités du Maroc .",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-30T18:16:12Z",
       "countryCode": "MA",
       "official": false,
       "type": "news"
