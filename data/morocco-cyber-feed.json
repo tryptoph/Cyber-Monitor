@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2026-12-31T19:58:15Z",
+  "generatedAt": "2027-01-01T07:11:16Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -115,45 +115,6 @@
       "published": "2026-12-31T19:58:14Z",
       "countryCode": "MA",
       "official": true,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "قرصنة تعلق موقع الوثائق الرسمية بفرنسا",
-      "link": "https://www.hespress.com/%d9%82%d8%b1%d8%b5%d9%86%d8%a9-%d8%aa%d8%b9%d9%84%d9%82-%d9%85%d9%88%d9%82%d8%b9-%d8%a7%d9%84%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b1%d8%b3%d9%85%d9%8a%d8%a9-%d8%a8%d9%81%d8%b1%d9%86%d8%b3-1864867.html",
-      "description": "عُلّق الموقع الذي يتولى إدارة بطاقات الهوية وجوازات السفر ورخص القيادة في فرنسا «مؤقتا»، إثر سرقة بيانات، بحسب ما أعلنت وزارة الداخلية في بيان، الخميس. وجاء في البيان أنه «تم رصد محاولة لاختراق البيانات في أواخر فترة الصباح، وهي بيانات ذات طابع شخصي متأتية من خدمات على الإنترنت» لموقع «فرانس تيتر»، مشيرا إلى تعليق العمل […] The post قرصنة تعلق موقع الوثائق الرسمية بفرنسا appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-31T19:22:26Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-fr-douanes-ce-que-la-loi-de-finances-2027-change-au-maroc",
-      "title": "Douanes : ce que la loi de finances 2027 change au Maroc",
-      "link": "https://fr.hespress.com/502435-douanes-ce-que-la-loi-de-finances-2027-change-au-maroc.html",
-      "description": "Exonérations sur les importations de viandes, renchérissement de certains produits manufacturés, réaménagement de la fiscalité automobile et nouvelles dispositions en faveur des préparatifs du Mondial 2030. La loi de finances 2027 introduit une série de changements dans la réglementation douanière, dont plusieurs entreront en application dès le 1er janvier. La nouvelle année s’accompagne d’un réaménagement […] The post Douanes : ce que la loi de finances 2027 change au Maroc appeared first on He",
-      "source": "Hespress Français",
-      "sourceKey": "hespress-fr",
-      "category": "morocco",
-      "published": "2026-12-31T18:07:17Z",
-      "countryCode": "MA",
-      "official": false,
-      "type": "news"
-    },
-    {
-      "id": "hespress-ar-item",
-      "title": "صفقة تبادلية تقرب أبو خلال من كالياري",
-      "link": "https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a9-%d8%aa%d8%a8%d8%a7%d8%af%d9%84%d9%8a%d8%a9-%d8%aa%d9%82%d8%b1%d8%a8-%d8%a3%d8%a8%d9%88-%d8%ae%d9%84%d8%a7%d9%84-%d9%85%d9%86-%d9%83%d8%a7%d9%84%d9%8a%d8%a7%d8%b1%d9%8a-1864815.html",
-      "description": "فتح نادي كالياري الإيطالي باب المفاوضات مع مسؤولي تورينو، للاستفسار عن إمكانية التعاقد مع الدولي المغربي زكرياء أبو خلال خلال فترة الانتقالات الشتوية، في إطار مساعيه لتعزيز خطه الهجومي خلال النصف الثاني من الموسم. وذكر موقع «توتو كالياري»، الخميس، نقلا عن الصحافي الإيطالي لوكا تشيركيوني، أن الصيغة المقترحة لإتمام الصفقة تتمثل في استعارة المهاجم المغربي […] The post صفقة تبادلية تقرب أبو خلال من كالياري appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
-      "source": "Hespress Arabic",
-      "sourceKey": "hespress-ar",
-      "category": "morocco",
-      "published": "2026-12-31T17:38:06Z",
-      "countryCode": "MA",
-      "official": false,
       "type": "news"
     },
     {
