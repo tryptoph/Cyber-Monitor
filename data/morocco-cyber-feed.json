@@ -1,6 +1,6 @@
 {
   "countryFocus": "MA",
-  "generatedAt": "2027-01-01T07:11:16Z",
+  "generatedAt": "2027-01-01T19:59:49Z",
   "sources": [
     "https://www.dgssi.gov.ma/fr/bulletins/",
     "https://www.dgssi.gov.ma/en/",
@@ -13,6 +13,45 @@
     "https://www.lavieeco.com/feed/"
   ],
   "items": [
+    {
+      "id": "hespress-en-moroccan-exporters-face-new-eu-carbon-pricing-rules-starting-today",
+      "title": "Moroccan exporters face new EU carbon pricing rules starting today",
+      "link": "https://en.hespress.com/152113-moroccan-exporters-face-new-eu-carbon-pricing-rules-starting-today.html",
+      "description": "Moroccan industrial exports covered by the European Union’s carbon border tax face a new pricing regime starting Friday, with the bloc switching from quarterly to weekly calculations of the cost of carbon certificates. The change marks a new stage in the implementation of the Carbon Border Adjustment Mechanism (CBAM), as European importers prepare to make […] The post Moroccan exporters face new EU carbon pricing rules starting today appeared first on HESPRESS English - Morocco News .",
+      "source": "Hespress English",
+      "sourceKey": "hespress-en",
+      "category": "morocco",
+      "published": "2027-01-01T18:00:35Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "hespress-fr-s-curit-nationale-14-412-fonctionnaires-b-n-ficient-d-une-promotion-au-titre-de-2026",
+      "title": "Sécurité nationale : 14.412 fonctionnaires bénéficient d’une promotion au titre de 2026",
+      "link": "https://fr.hespress.com/502508-securite-nationale-14-412-fonctionnaires-beneficient-dune-promotion-au-titre-de-2026.html",
+      "description": "Près de 90 % des agents de la Direction générale de la sûreté nationale (DGSN) inscrits sur les listes de promotion ont été concernés par cette opération, qui porte sur un total de 13.575 bénéficiaires. À la Direction générale de la surveillance du territoire (DGST), 837 fonctionnaires ont également été promus. Au total, 14.412 fonctionnaires […] The post Sécurité nationale : 14.412 fonctionnaires bénéficient d’une promotion au titre de 2026 appeared first on Hespress Français - Actualités du Ma",
+      "source": "Hespress Français",
+      "sourceKey": "hespress-fr",
+      "category": "morocco",
+      "published": "2027-01-01T16:11:44Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
+    {
+      "id": "aujourdhui-souverainet-conomique-le-prix-de-nos-d-pendances",
+      "title": "SOUVERAINETÉ économique : Le prix de nos dépendances",
+      "link": "https://aujourdhui.ma/economie/souverainete-economique-le-prix-de-nos-dependances",
+      "description": "Priorité La variation des cours de l’énergie et de certaines matières premières stratégiques a donné en 2026 une dimension très concrète à la question de la souveraineté économique. Les capacités productives locales en deviennent un enjeu de premier ordre. Les dix premiers mois de l’année ont donné lieu à un phénomène qui mérite d’être isolé […]",
+      "source": "Aujourd'hui le Maroc",
+      "sourceKey": "aujourdhui",
+      "category": "morocco",
+      "published": "2027-01-01T15:40:16Z",
+      "countryCode": "MA",
+      "official": false,
+      "type": "news"
+    },
     {
       "id": "dgssi-73983112-26-vuln-rabilit-dans-libvncserver",
       "title": "73983112/26 - Vulnérabilité dans LibVNCServer",
